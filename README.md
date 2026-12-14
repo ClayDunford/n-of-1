@@ -2,7 +2,7 @@
 
 Clay Dunford · Computational Cancer Biology
 
-**[Open the executed notebook](model_training.ipynb)** · [Generation prompts and data](generation/README.md) · [GPU training instructions](training/README.md) · [Data sources](docs/data.md)
+**[Open the executed notebook](model_training.ipynb)** · **[View interactive presentation](https://claydunford.com/n-of-1/0287cea93a9b690554bb37e9.html)** · [Generation prompts and data](generation/README.md) · [GPU training instructions](training/README.md) · [Data sources](docs/data.md)
 
 My experience gathering my mom’s medical records raised a question for me. Could a patient use a small model on a personal laptop to turn scattered oncology reports into a structured dataset? For this project, I tested whether training on fictional reports could improve how accurately a model extracts findings from clinical text.
 
