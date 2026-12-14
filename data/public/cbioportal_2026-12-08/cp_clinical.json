@@ -1,0 +1,218 @@
+[
+ {
+  "study": "pancan_mappyacts_2022",
+  "sample": "S-001",
+  "patient": "U-002",
+  "ONCOTREE_CODE": "CPT",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "pancan_mappyacts_2022",
+  "sample": "S-003",
+  "patient": "U-004",
+  "ONCOTREE_CODE": "CPT",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "pancan_mappyacts_2022",
+  "sample": "S-005",
+  "patient": "U-006",
+  "ONCOTREE_CODE": "CPT",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "pancan_mappyacts_2022",
+  "sample": "S-007",
+  "patient": "U-008",
+  "ONCOTREE_CODE": "CPT",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "pancan_mappyacts_2022",
+  "sample": "S-009",
+  "patient": "U-010",
+  "ONCOTREE_CODE": "CPT",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "pancan_mappyacts_2022",
+  "sample": "S-011",
+  "patient": "U-012",
+  "ONCOTREE_CODE": "CPT",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "msk_ch_2020",
+  "sample": "S-013",
+  "patient": "P-014",
+  "ONCOTREE_CODE": "ACPP",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "msk_ch_2023",
+  "sample": "S-015",
+  "patient": "P-014",
+  "ONCOTREE_CODE": "CPP",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "msk_impact_50k_2026",
+  "sample": "S-016",
+  "patient": "P-014",
+  "ONCOTREE_CODE": "CPP",
+  "P_AGE_AT_DX": "47",
+  "SAMPLE_TYPE": "Primary"
+ },
+ {
+  "study": "msk_impact_50k_2026",
+  "sample": "S-017",
+  "patient": "P-014",
+  "ONCOTREE_CODE": "CPP",
+  "P_AGE_AT_DX": "47",
+  "SAMPLE_TYPE": "Primary"
+ },
+ {
+  "study": "msk_ch_2020",
+  "sample": "S-018",
+  "patient": "P-019",
+  "ONCOTREE_CODE": "ACPP",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "msk_ch_2023",
+  "sample": "S-020",
+  "patient": "P-019",
+  "ONCOTREE_CODE": "CPT",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "msk_impact_50k_2026",
+  "sample": "S-021",
+  "patient": "P-019",
+  "ONCOTREE_CODE": "CPT",
+  "P_AGE_AT_DX": "39",
+  "SAMPLE_TYPE": "Primary"
+ },
+ {
+  "study": "msk_ch_2020",
+  "sample": "S-022",
+  "patient": "P-023",
+  "ONCOTREE_CODE": "ACPP",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "msk_ch_2023",
+  "sample": "S-024",
+  "patient": "P-025",
+  "ONCOTREE_CODE": "CPC",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "msk_impact_50k_2026",
+  "sample": "S-026",
+  "patient": "P-025",
+  "ONCOTREE_CODE": "CPC",
+  "P_AGE_AT_DX": "1",
+  "SAMPLE_TYPE": "Primary"
+ },
+ {
+  "study": "msk_ch_2023",
+  "sample": "S-027",
+  "patient": "P-028",
+  "ONCOTREE_CODE": "CPC",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "msk_impact_50k_2026",
+  "sample": "S-029",
+  "patient": "P-028",
+  "ONCOTREE_CODE": "CPC",
+  "P_AGE_AT_DX": "2",
+  "SAMPLE_TYPE": "Primary"
+ },
+ {
+  "study": "csf_msk_2024",
+  "sample": "S-030",
+  "patient": "P-028",
+  "ONCOTREE_CODE": "CPC",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "msk_ch_2023",
+  "sample": "S-031",
+  "patient": "P-032",
+  "ONCOTREE_CODE": "CPP",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "msk_impact_50k_2026",
+  "sample": "S-033",
+  "patient": "P-032",
+  "ONCOTREE_CODE": "CPP",
+  "P_AGE_AT_DX": "61",
+  "SAMPLE_TYPE": "Primary"
+ },
+ {
+  "study": "msk_ch_2023",
+  "sample": "S-034",
+  "patient": "P-035",
+  "ONCOTREE_CODE": "ACPP",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "msk_impact_50k_2026",
+  "sample": "S-036",
+  "patient": "P-035",
+  "ONCOTREE_CODE": "ACPP",
+  "P_AGE_AT_DX": "4",
+  "SAMPLE_TYPE": "Primary"
+ },
+ {
+  "study": "msk_ctdna_vte_2024",
+  "sample": "S-037",
+  "patient": "P-038",
+  "ONCOTREE_CODE": "CPT",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "csf_msk_2024",
+  "sample": "S-039",
+  "patient": "P-040",
+  "ONCOTREE_CODE": "CPP",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "csf_msk_2024",
+  "sample": "S-041",
+  "patient": "P-042",
+  "ONCOTREE_CODE": "CPT",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ },
+ {
+  "study": "mixed_pipseq_2017",
+  "sample": "S-043",
+  "patient": "U-044",
+  "ONCOTREE_CODE": "CPP",
+  "P_AGE_AT_DX": null,
+  "SAMPLE_TYPE": null
+ }
+]

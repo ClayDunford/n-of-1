@@ -1,0 +1,1272 @@
+{
+ "pancan_mappyacts_2022": [],
+ "msk_ch_2020": [],
+ "msk_ch_2023": [],
+ "msk_impact_50k_2026": [
+  {
+   "studyId": "msk_impact_50k_2026",
+   "sampleId": "S-017",
+   "patientId": "P-014",
+   "gene": {
+    "hugoGeneSymbol": "TERT"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "5",
+   "startPosition": 1295228,
+   "endPosition": 1295228,
+   "referenceAllele": "G",
+   "variantAllele": "A",
+   "proteinChange": "Promoter"
+  },
+  {
+   "studyId": "msk_impact_50k_2026",
+   "sampleId": "S-021",
+   "patientId": "P-019",
+   "gene": {
+    "hugoGeneSymbol": "DNMT3A"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "2",
+   "startPosition": 25469943,
+   "endPosition": 25469956,
+   "referenceAllele": "TGCGGTACATGGGC",
+   "variantAllele": "-",
+   "proteinChange": "P363Sfs*25"
+  },
+  {
+   "studyId": "msk_impact_50k_2026",
+   "sampleId": "S-021",
+   "patientId": "P-019",
+   "gene": {
+    "hugoGeneSymbol": "TP53"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "17",
+   "startPosition": 7578550,
+   "endPosition": 7578550,
+   "referenceAllele": "G",
+   "variantAllele": "A",
+   "proteinChange": "S127F"
+  },
+  {
+   "studyId": "msk_impact_50k_2026",
+   "sampleId": "S-026",
+   "patientId": "P-025",
+   "gene": {
+    "hugoGeneSymbol": "TP53"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "17",
+   "startPosition": 7577112,
+   "endPosition": 7577112,
+   "referenceAllele": "C",
+   "variantAllele": "T",
+   "proteinChange": "A276T"
+  },
+  {
+   "studyId": "msk_impact_50k_2026",
+   "sampleId": "S-029",
+   "patientId": "P-028",
+   "gene": {
+    "hugoGeneSymbol": "TERT"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "5",
+   "startPosition": 1295228,
+   "endPosition": 1295228,
+   "referenceAllele": "G",
+   "variantAllele": "T",
+   "proteinChange": "Promoter"
+  },
+  {
+   "studyId": "msk_impact_50k_2026",
+   "sampleId": "S-033",
+   "patientId": "P-032",
+   "gene": {
+    "hugoGeneSymbol": "TERT"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "5",
+   "startPosition": 1295228,
+   "endPosition": 1295228,
+   "referenceAllele": "G",
+   "variantAllele": "A",
+   "proteinChange": "Promoter"
+  }
+ ],
+ "csf_msk_2024": [
+  {
+   "studyId": "csf_msk_2024",
+   "sampleId": "S-030",
+   "patientId": "P-028",
+   "gene": {
+    "hugoGeneSymbol": "TERT"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "5",
+   "startPosition": 1295228,
+   "endPosition": 1295228,
+   "referenceAllele": "G",
+   "variantAllele": "T",
+   "proteinChange": "Promoter"
+  }
+ ],
+ "msk_ctdna_vte_2024": [],
+ "mixed_pipseq_2017": [
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "AARS1"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "16",
+   "startPosition": 70305842,
+   "endPosition": 70305842,
+   "referenceAllele": "C",
+   "variantAllele": "T",
+   "proteinChange": "M171I"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "AXL"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "19",
+   "startPosition": 41736931,
+   "endPosition": 41736931,
+   "referenceAllele": "T",
+   "variantAllele": "A",
+   "proteinChange": "S216T"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "AXL"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "19",
+   "startPosition": 41736932,
+   "endPosition": 41736932,
+   "referenceAllele": "C",
+   "variantAllele": "A",
+   "proteinChange": "S216Y"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "CASP5"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "11",
+   "startPosition": 104879696,
+   "endPosition": 104879696,
+   "referenceAllele": "T",
+   "variantAllele": "-",
+   "proteinChange": "R23Gfs*21"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "CDC27"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "17",
+   "startPosition": 45234298,
+   "endPosition": 45234298,
+   "referenceAllele": "G",
+   "variantAllele": "C",
+   "proteinChange": "L275V"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "CPE"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "4",
+   "startPosition": 166388837,
+   "endPosition": 166388837,
+   "referenceAllele": "T",
+   "variantAllele": "-",
+   "proteinChange": "X169_splice"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "CTBS"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "1",
+   "startPosition": 85040024,
+   "endPosition": 85040032,
+   "referenceAllele": "CAGCAGCGC",
+   "variantAllele": "-",
+   "proteinChange": "L31_L33del"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "CTNS"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "17",
+   "startPosition": 3561396,
+   "endPosition": 3561396,
+   "referenceAllele": "C",
+   "variantAllele": "T",
+   "proteinChange": "T260I"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "PHC2"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "1",
+   "startPosition": 33820853,
+   "endPosition": 33820853,
+   "referenceAllele": "G",
+   "variantAllele": "A",
+   "proteinChange": "A326="
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "FOXD2"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "1",
+   "startPosition": 47904686,
+   "endPosition": 47904687,
+   "referenceAllele": "-",
+   "variantAllele": "CCGCAC",
+   "proteinChange": "P292_H293dup"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "FLNA"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "23",
+   "startPosition": 153580610,
+   "endPosition": 153580611,
+   "referenceAllele": "-",
+   "variantAllele": "G",
+   "proteinChange": "A2238Sfs*15"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "FLT3"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "13",
+   "startPosition": 28674628,
+   "endPosition": 28674628,
+   "referenceAllele": "T",
+   "variantAllele": "C",
+   "proteinChange": "D7G"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "GPR31"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "6",
+   "startPosition": 167570916,
+   "endPosition": 167570916,
+   "referenceAllele": "G",
+   "variantAllele": "A",
+   "proteinChange": "S135L"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "GRIN2C"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "17",
+   "startPosition": 72839138,
+   "endPosition": 72839139,
+   "referenceAllele": "-",
+   "variantAllele": "GGCTCCGGG",
+   "proteinChange": "E1048_L1049insPPE"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "LRCH4"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "7",
+   "startPosition": 100172792,
+   "endPosition": 100172792,
+   "referenceAllele": "C",
+   "variantAllele": "A",
+   "proteinChange": "V664F"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "ABCC1"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "16",
+   "startPosition": 16173235,
+   "endPosition": 16173235,
+   "referenceAllele": "C",
+   "variantAllele": "T",
+   "proteinChange": "A672V"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "NDUFA10"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "2",
+   "startPosition": 240964714,
+   "endPosition": 240964714,
+   "referenceAllele": "G",
+   "variantAllele": "C",
+   "proteinChange": "A2G"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "PDHB"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "3",
+   "startPosition": 58416429,
+   "endPosition": 58416429,
+   "referenceAllele": "C",
+   "variantAllele": "A",
+   "proteinChange": "D182Y"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "POLRMT"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "19",
+   "startPosition": 621561,
+   "endPosition": 621561,
+   "referenceAllele": "C",
+   "variantAllele": "A",
+   "proteinChange": "V713L"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "PRODH"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "22",
+   "startPosition": 18923745,
+   "endPosition": 18923745,
+   "referenceAllele": "G",
+   "variantAllele": "T",
+   "proteinChange": "P19Q"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "CCL20"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "2",
+   "startPosition": 228680167,
+   "endPosition": 228680167,
+   "referenceAllele": "T",
+   "variantAllele": "-",
+   "proteinChange": "X26_splice"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "STAT5A"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "17",
+   "startPosition": 40451801,
+   "endPosition": 40451801,
+   "referenceAllele": "C",
+   "variantAllele": "-",
+   "proteinChange": "Q195Rfs*4"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "NIPSNAP1"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "22",
+   "startPosition": 29954904,
+   "endPosition": 29954904,
+   "referenceAllele": "C",
+   "variantAllele": "T",
+   "proteinChange": "A249T"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "HERC1"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "15",
+   "startPosition": 63999022,
+   "endPosition": 63999022,
+   "referenceAllele": "T",
+   "variantAllele": "A",
+   "proteinChange": "R1531S"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "HERC1"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "15",
+   "startPosition": 63999021,
+   "endPosition": 63999021,
+   "referenceAllele": "G",
+   "variantAllele": "C",
+   "proteinChange": "R1532G"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "BSN"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "3",
+   "startPosition": 49592094,
+   "endPosition": 49592132,
+   "referenceAllele": "GCGCCGGCCCCGGCCCGGGCCCCGGCCCCGGCCCCGGCG",
+   "variantAllele": "-",
+   "proteinChange": "G20_G32del"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "HS6ST1"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "2",
+   "startPosition": 129075951,
+   "endPosition": 129075951,
+   "referenceAllele": "G",
+   "variantAllele": "C",
+   "proteinChange": "H63D"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "RUBCN"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "3",
+   "startPosition": 197402391,
+   "endPosition": 197402391,
+   "referenceAllele": "G",
+   "variantAllele": "T",
+   "proteinChange": "X883_splice"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "SORBS1"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "10",
+   "startPosition": 97096325,
+   "endPosition": 97096325,
+   "referenceAllele": "C",
+   "variantAllele": "-",
+   "proteinChange": "G1198Vfs*90"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "SORBS1"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "10",
+   "startPosition": 97096320,
+   "endPosition": 97096322,
+   "referenceAllele": "GCC",
+   "variantAllele": "-",
+   "proteinChange": "G1199del"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "WWP2"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "16",
+   "startPosition": 69965408,
+   "endPosition": 69965408,
+   "referenceAllele": "T",
+   "variantAllele": "-",
+   "proteinChange": "X508_splice"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "CIT"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "12",
+   "startPosition": 120189983,
+   "endPosition": 120189983,
+   "referenceAllele": "G",
+   "variantAllele": "T",
+   "proteinChange": "Q926K"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "HHLA2"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "3",
+   "startPosition": 108081186,
+   "endPosition": 108081186,
+   "referenceAllele": "T",
+   "variantAllele": "-",
+   "proteinChange": "X335_splice"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "FKBP9"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "7",
+   "startPosition": 33015987,
+   "endPosition": 33015987,
+   "referenceAllele": "T",
+   "variantAllele": "G",
+   "proteinChange": "Y193*"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "MAPK8IP3"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "16",
+   "startPosition": 1814440,
+   "endPosition": 1814440,
+   "referenceAllele": "A",
+   "variantAllele": "G",
+   "proteinChange": "T753A"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "MDN1"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "6",
+   "startPosition": 90503594,
+   "endPosition": 90503594,
+   "referenceAllele": "G",
+   "variantAllele": "T",
+   "proteinChange": "Q248K"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "ARHGEF18"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "19",
+   "startPosition": 7512025,
+   "endPosition": 7512025,
+   "referenceAllele": "C",
+   "variantAllele": "A",
+   "proteinChange": "Q382K"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "UFL1"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "6",
+   "startPosition": 97000355,
+   "endPosition": 97000355,
+   "referenceAllele": "T",
+   "variantAllele": "-",
+   "proteinChange": "X662_splice"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "NELFB"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "9",
+   "startPosition": 140161411,
+   "endPosition": 140161412,
+   "referenceAllele": "AC",
+   "variantAllele": "-",
+   "proteinChange": "T371Qfs*13"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "CCDC9"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "19",
+   "startPosition": 47774648,
+   "endPosition": 47774648,
+   "referenceAllele": "G",
+   "variantAllele": "A",
+   "proteinChange": "E437K"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "FGF22"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "19",
+   "startPosition": 640068,
+   "endPosition": 640068,
+   "referenceAllele": "C",
+   "variantAllele": "T",
+   "proteinChange": "S48F"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "RRP7A"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "22",
+   "startPosition": 42910686,
+   "endPosition": 42910687,
+   "referenceAllele": "-",
+   "variantAllele": "A",
+   "proteinChange": "X186_splice"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "SLC6A16"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "19",
+   "startPosition": 49812146,
+   "endPosition": 49812146,
+   "referenceAllele": "G",
+   "variantAllele": "A",
+   "proteinChange": "R406C"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "EHD3"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "2",
+   "startPosition": 31489103,
+   "endPosition": 31489103,
+   "referenceAllele": "G",
+   "variantAllele": "-",
+   "proteinChange": "V381*"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "ZDHHC3"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "3",
+   "startPosition": 44986745,
+   "endPosition": 44986745,
+   "referenceAllele": "C",
+   "variantAllele": "T",
+   "proteinChange": "E116K"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "ZMYND10"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "3",
+   "startPosition": 50379299,
+   "endPosition": 50379300,
+   "referenceAllele": "-",
+   "variantAllele": "G",
+   "proteinChange": "H355Pfs*23"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "FAM90A1"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "12",
+   "startPosition": 8374781,
+   "endPosition": 8374782,
+   "referenceAllele": "-",
+   "variantAllele": "ACG",
+   "proteinChange": "T344_S345insV"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "SBNO1"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "12",
+   "startPosition": 123798207,
+   "endPosition": 123798207,
+   "referenceAllele": "C",
+   "variantAllele": "T",
+   "proteinChange": "M1060I"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "BTBD2"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "19",
+   "startPosition": 1990825,
+   "endPosition": 1990825,
+   "referenceAllele": "G",
+   "variantAllele": "A",
+   "proteinChange": "X229_splice"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "RABL6"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "9",
+   "startPosition": 139733410,
+   "endPosition": 139733410,
+   "referenceAllele": "G",
+   "variantAllele": "A",
+   "proteinChange": "D445N"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "KMT2E"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "7",
+   "startPosition": 104707170,
+   "endPosition": 104707170,
+   "referenceAllele": "T",
+   "variantAllele": "-",
+   "proteinChange": "X139_splice"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "DNAH7"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "2",
+   "startPosition": 196889224,
+   "endPosition": 196889225,
+   "referenceAllele": "-",
+   "variantAllele": "A",
+   "proteinChange": "V226Cfs*11"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "TMPRSS4"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "11",
+   "startPosition": 117988068,
+   "endPosition": 117988068,
+   "referenceAllele": "G",
+   "variantAllele": "T",
+   "proteinChange": "V401L"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "CHTF18"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "16",
+   "startPosition": 839011,
+   "endPosition": 839011,
+   "referenceAllele": "A",
+   "variantAllele": "G",
+   "proteinChange": "R58G"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "KIF9"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "3",
+   "startPosition": 47284657,
+   "endPosition": 47284657,
+   "referenceAllele": "C",
+   "variantAllele": "A",
+   "proteinChange": "Q531H"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "ATPAF1"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "1",
+   "startPosition": 47133811,
+   "endPosition": 47133811,
+   "referenceAllele": "T",
+   "variantAllele": "C",
+   "proteinChange": "S85G"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "CPSF7"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "11",
+   "startPosition": 61183605,
+   "endPosition": 61183605,
+   "referenceAllele": "C",
+   "variantAllele": "A",
+   "proteinChange": "A356S"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "DDHD1"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "14",
+   "startPosition": 53619494,
+   "endPosition": 53619495,
+   "referenceAllele": "-",
+   "variantAllele": "CGCCGC",
+   "proteinChange": "G111_G112dup"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "RNF170"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "8",
+   "startPosition": 42711332,
+   "endPosition": 42711333,
+   "referenceAllele": "-",
+   "variantAllele": "T",
+   "proteinChange": "E250Rfs*9"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "RILP"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "17",
+   "startPosition": 1552519,
+   "endPosition": 1552519,
+   "referenceAllele": "C",
+   "variantAllele": "T",
+   "proteinChange": "R135Q"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "SELENOO"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "22",
+   "startPosition": 50639473,
+   "endPosition": 50639473,
+   "referenceAllele": "T",
+   "variantAllele": "C",
+   "proteinChange": "V3A"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "LMF2"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "22",
+   "startPosition": 50943875,
+   "endPosition": 50943876,
+   "referenceAllele": "-",
+   "variantAllele": "G",
+   "proteinChange": "L337Pfs*4"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "GRIN3B"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "19",
+   "startPosition": 1009365,
+   "endPosition": 1009365,
+   "referenceAllele": "T",
+   "variantAllele": "A",
+   "proteinChange": "Y966N"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "ARAP2"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "4",
+   "startPosition": 36162129,
+   "endPosition": 36162130,
+   "referenceAllele": "-",
+   "variantAllele": "GT",
+   "proteinChange": "F799Hfs*15"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "SLC43A2"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "17",
+   "startPosition": 1489249,
+   "endPosition": 1489249,
+   "referenceAllele": "C",
+   "variantAllele": "T",
+   "proteinChange": "C392Y"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "AFMID"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "17",
+   "startPosition": 76187118,
+   "endPosition": 76187118,
+   "referenceAllele": "C",
+   "variantAllele": "T",
+   "proteinChange": "T44I"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "AMER1"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "23",
+   "startPosition": 63412334,
+   "endPosition": 63412334,
+   "referenceAllele": "G",
+   "variantAllele": "T",
+   "proteinChange": "A278D"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "CDAN1"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "15",
+   "startPosition": 43027876,
+   "endPosition": 43027877,
+   "referenceAllele": "AG",
+   "variantAllele": "-",
+   "proteinChange": "S259*"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "TTLL11"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "9",
+   "startPosition": 124855336,
+   "endPosition": 124855337,
+   "referenceAllele": "-",
+   "variantAllele": "TGGCCT",
+   "proteinChange": "A122_T123insKA"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "TIGD1"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "2",
+   "startPosition": 233414394,
+   "endPosition": 233414394,
+   "referenceAllele": "T",
+   "variantAllele": "C",
+   "proteinChange": "M67V"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "THSD7A"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "7",
+   "startPosition": 11871469,
+   "endPosition": 11871470,
+   "referenceAllele": "-",
+   "variantAllele": "GCAGCG",
+   "proteinChange": "P33_L34dup"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "FAM83H"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "8",
+   "startPosition": 144810138,
+   "endPosition": 144810138,
+   "referenceAllele": "G",
+   "variantAllele": "A",
+   "proteinChange": "P498L"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "IRF2BP2"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "1",
+   "startPosition": 234744962,
+   "endPosition": 234744963,
+   "referenceAllele": "-",
+   "variantAllele": "TGC",
+   "proteinChange": "Q98dup"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "EEF1AKMT2"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "10",
+   "startPosition": 126450921,
+   "endPosition": 126450922,
+   "referenceAllele": "-",
+   "variantAllele": "A",
+   "proteinChange": "W275Lfs*41"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "PLIN5"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "19",
+   "startPosition": 4525046,
+   "endPosition": 4525046,
+   "referenceAllele": "A",
+   "variantAllele": "G",
+   "proteinChange": "C255R"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "MROH6"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "8",
+   "startPosition": 144649563,
+   "endPosition": 144649563,
+   "referenceAllele": "G",
+   "variantAllele": "A",
+   "proteinChange": "A669V"
+  },
+  {
+   "studyId": "mixed_pipseq_2017",
+   "sampleId": "S-043",
+   "patientId": "U-044",
+   "gene": {
+    "hugoGeneSymbol": "NBPF6"
+   },
+   "ncbiBuild": "GRCh37",
+   "chr": "1",
+   "startPosition": 109003778,
+   "endPosition": 109003778,
+   "referenceAllele": "A",
+   "variantAllele": "G",
+   "proteinChange": "I408V"
+  }
+ ]
+}

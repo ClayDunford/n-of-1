@@ -1,0 +1,137 @@
+[
+ {
+  "studyId": "pancan_mappyacts_2022",
+  "sampleId": "S-001",
+  "patientId": "U-002"
+ },
+ {
+  "studyId": "pancan_mappyacts_2022",
+  "sampleId": "S-003",
+  "patientId": "U-004"
+ },
+ {
+  "studyId": "pancan_mappyacts_2022",
+  "sampleId": "S-005",
+  "patientId": "U-006"
+ },
+ {
+  "studyId": "pancan_mappyacts_2022",
+  "sampleId": "S-007",
+  "patientId": "U-008"
+ },
+ {
+  "studyId": "pancan_mappyacts_2022",
+  "sampleId": "S-009",
+  "patientId": "U-010"
+ },
+ {
+  "studyId": "pancan_mappyacts_2022",
+  "sampleId": "S-011",
+  "patientId": "U-012"
+ },
+ {
+  "studyId": "msk_ch_2020",
+  "sampleId": "S-013",
+  "patientId": "P-014"
+ },
+ {
+  "studyId": "msk_ch_2023",
+  "sampleId": "S-015",
+  "patientId": "P-014"
+ },
+ {
+  "studyId": "msk_impact_50k_2026",
+  "sampleId": "S-016",
+  "patientId": "P-014"
+ },
+ {
+  "studyId": "msk_impact_50k_2026",
+  "sampleId": "S-017",
+  "patientId": "P-014"
+ },
+ {
+  "studyId": "msk_ch_2020",
+  "sampleId": "S-018",
+  "patientId": "P-019"
+ },
+ {
+  "studyId": "msk_ch_2023",
+  "sampleId": "S-020",
+  "patientId": "P-019"
+ },
+ {
+  "studyId": "msk_impact_50k_2026",
+  "sampleId": "S-021",
+  "patientId": "P-019"
+ },
+ {
+  "studyId": "msk_ch_2020",
+  "sampleId": "S-022",
+  "patientId": "P-023"
+ },
+ {
+  "studyId": "msk_ch_2023",
+  "sampleId": "S-024",
+  "patientId": "P-025"
+ },
+ {
+  "studyId": "msk_impact_50k_2026",
+  "sampleId": "S-026",
+  "patientId": "P-025"
+ },
+ {
+  "studyId": "msk_ch_2023",
+  "sampleId": "S-027",
+  "patientId": "P-028"
+ },
+ {
+  "studyId": "msk_impact_50k_2026",
+  "sampleId": "S-029",
+  "patientId": "P-028"
+ },
+ {
+  "studyId": "csf_msk_2024",
+  "sampleId": "S-030",
+  "patientId": "P-028"
+ },
+ {
+  "studyId": "msk_ch_2023",
+  "sampleId": "S-031",
+  "patientId": "P-032"
+ },
+ {
+  "studyId": "msk_impact_50k_2026",
+  "sampleId": "S-033",
+  "patientId": "P-032"
+ },
+ {
+  "studyId": "msk_ch_2023",
+  "sampleId": "S-034",
+  "patientId": "P-035"
+ },
+ {
+  "studyId": "msk_impact_50k_2026",
+  "sampleId": "S-036",
+  "patientId": "P-035"
+ },
+ {
+  "studyId": "msk_ctdna_vte_2024",
+  "sampleId": "S-037",
+  "patientId": "P-038"
+ },
+ {
+  "studyId": "csf_msk_2024",
+  "sampleId": "S-039",
+  "patientId": "P-040"
+ },
+ {
+  "studyId": "csf_msk_2024",
+  "sampleId": "S-041",
+  "patientId": "P-042"
+ },
+ {
+  "studyId": "mixed_pipseq_2017",
+  "sampleId": "S-043",
+  "patientId": "U-044"
+ }
+]

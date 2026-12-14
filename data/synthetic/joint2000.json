@@ -1,0 +1,1202 @@
+[
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_001_01",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"Lesion A\",\"location_as_written\":\"left cerebellar hemisphere\",\"current_size\":\"6 mm\",\"previous_size\":\"11 mm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"14/08/2026\",\"change\":\"decreased\",\"change_as_written\":\"decreased\",\"evidence_quote\":\"Lesion A, left cerebellar hemisphere, now measures 6 mm (axial), previously 11 mm, decreased.\"},{\"label_as_written\":\"Lesion B\",\"location_as_written\":\"right frontal operculum\",\"current_size\":\"9 x 7 mm\",\"previous_size\":\"5 x 4 mm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"14/08/2026\",\"change\":\"increased\",\"change_as_written\":\"increased\",\"evidence_quote\":\"Lesion B in the right frontal operculum measures 9 x 7 mm on axial post-contrast images, previously 5 x 4 mm, increased with new surrounding edema.\"}],\"overall_assessment\":\"Mixed response: decreased Lesion A, enlarging Lesion B.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_001_02",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"segment IVa\",\"current_size\":\"2.1 cm\",\"previous_size\":\"not stated\",\"measurement_plane\":\"axial\",\"comparison_date\":\"3 June 2026\",\"change\":\"new\",\"change_as_written\":\"new\",\"evidence_quote\":\"Compared with the study of 3 June 2026, there is a new arterially enhancing lesion with washout and capsule in segment IVa measuring 2.1 cm on axial images, categorized LR-5.\"}],\"overall_assessment\":\"new LR-5 observation in segment IVa, consistent with hepatocellular carcinoma.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_001_03",
+  "raw": "{\"lesions\":[],\"overall_assessment\":\"PI-RADS 2. No clinically significant lesion identified.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_001_04",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"Mass 1\",\"location_as_written\":\"left breast 2 o'clock, 4 cm from the nipple\",\"current_size\":\"not stated\",\"previous_size\":\"3.4 cm\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"2026-05-19\",\"change\":\"resolved\",\"change_as_written\":\"no longer visible\",\"evidence_quote\":\"Mass 1, left breast 2 o'clock, 4 cm from the nipple, previously 3.4 cm, is no longer visible; only the clip artifact remains.\"},{\"label_as_written\":\"not stated\",\"location_as_written\":\"9 o'clock\",\"current_size\":\"4 mm\",\"previous_size\":\"not stated\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"2024\",\"change\":\"stable\",\"change_as_written\":\"stable\",\"evidence_quote\":\"4 mm enhancing focus at 9 o'clock, stable since 2024\"}],\"overall_assessment\":\"Complete imaging response of Mass 1.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_001_05",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"L1\",\"location_as_written\":\"VIII\",\"current_size\":\"32 mm\",\"previous_size\":\"41 mm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"09/09/2026\",\"change\":\"decreased\",\"change_as_written\":\"smaller\",\"evidence_quote\":\"L1 | VIII | 32 mm | 41 mm | smaller\"},{\"label_as_written\":\"L2\",\"location_as_written\":\"V\",\"current_size\":\"18 mm\",\"previous_size\":\"15 mm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"09/09/2026\",\"change\":\"increased\",\"change_as_written\":\"slightly increased\",\"evidence_quote\":\"L2 | V | 18 mm | 18 mm | unchanged\\nADDENDUM: L2 (segment V) measures 18 mm; its prior measurement is corrected to 15 mm after re-review of the 09/09/2026 study, and L2 is therefore slightly increased.\"},{\"label_as_written\":\"L3\",\"location_as_written\":\"II\",\"current_size\":\"7 mm\",\"previous_size\":\"not stated\",\"measurement_plane\":\"axial\",\"comparison_date\":\"09/09/2026\",\"change\":\"new\",\"change_as_written\":\"new since prior\",\"evidence_quote\":\"L3 | II | 7 mm | — | new since prior\"}],\"overall_assessment\":\"Mixed hepatic response with new segment II metastasis.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_001_06",
+  "raw": "{\"lesions\":[],\"overall_assessment\":\"No evidence of osseous metastatic disease.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_001_07",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"pancreatic head\",\"current_size\":\"not stated\",\"previous_size\":\"not stated\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"30 April 2026\",\"change\":\"stable\",\"change_as_written\":\"unchanged\",\"evidence_quote\":\"The hypoenhancing mass in the pancreatic head, abutting the SMV, is poorly delineated owing to stent-related susceptibility artifact and is not reliably measurable; it is unchanged in extent compared with 30 April 2026.\"}],\"overall_assessment\":\"Poorly delineated pancreatic head tumor, grossly stable.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_001_08",
+  "raw": "{\"lesions\":[],\"overall_assessment\":\"No MRI evidence of local recurrence.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_001_09",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"Lesion 1\",\"location_as_written\":\"T9 vertebral body\",\"current_size\":\"14 mm\",\"previous_size\":\"22 mm\",\"measurement_plane\":\"sagittal\",\"comparison_date\":\"4 September 2026\",\"change\":\"decreased\",\"change_as_written\":\"decreased\",\"evidence_quote\":\"Lesion 1, a T2-hyperintense marrow-replacing deposit in the T9 vertebral body, measures 14 mm sagittal, previously 22 mm, and has decreased.\"},{\"label_as_written\":\"Lesion 2\",\"location_as_written\":\"left sacral ala\",\"current_size\":\"19 mm\",\"previous_size\":\"19 mm\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"4 September 2026\",\"change\":\"stable\",\"change_as_written\":\"stable\",\"evidence_quote\":\"Lesion 2 in the left sacral ala measures 19 mm, previously 19 mm, and is stable.\"}],\"overall_assessment\":\"Partial treatment response at T9; sacral disease stable.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_001_10",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"low rectum, 4–7 o'clock, lower edge 3 cm from anal verge\",\"current_size\":\"1.6 cm\",\"previous_size\":\"4.8 cm\",\"measurement_plane\":\"craniocaudal\",\"comparison_date\":\"2026-07-07\",\"change\":\"decreased\",\"change_as_written\":\"regressed\",\"evidence_quote\":\"Primary tumour: low rectum, 4–7 o'clock, lower edge 3 cm from anal verge. Now 1.6 cm craniocaudal versus 4.8 cm at baseline; regressed, predominantly low T2 fibrosis with small residual intermediate signal.\"}],\"overall_assessment\":\"Partial response of the rectal primary, mrTRG 3.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_002_01",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"Lesion A\",\"location_as_written\":\"left frontal lobe\",\"current_size\":\"6 mm\",\"previous_size\":\"11 mm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"2026-08-19\",\"change\":\"decreased\",\"change_as_written\":\"decreased\",\"evidence_quote\":\"Lesion A, left frontal lobe, measures 6 mm axial, previously 11 mm, decreased.\"},{\"label_as_written\":\"Lesion B\",\"location_as_written\":\"right cerebellar hemisphere\",\"current_size\":\"14 x 12 mm\",\"previous_size\":\"9 x 8 mm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"2026-08-19\",\"change\":\"increased\",\"change_as_written\":\"increased\",\"evidence_quote\":\"Lesion B in the right cerebellar hemisphere now measures 14 x 12 mm axial, previously 9 x 8 mm, increased, with surrounding edema.\"},{\"label_as_written\":\"not stated\",\"location_as_written\":\"left occipital cortex\",\"current_size\":\"3 mm\",\"previous_size\":\"not stated\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"2026-08-19\",\"change\":\"new\",\"change_as_written\":\"new\",\"evidence_quote\":\"A new 3 mm enhancing focus is present in the left occipital cortex.\"}],\"overall_assessment\":\"Mixed response with enlarging right cerebellar metastasis and new left occipital lesion; left frontal lesion decreased.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_002_02",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"segment 8\",\"current_size\":\"2.1 cm\",\"previous_size\":\"2.4 cm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"03/02/2026\",\"change\":\"not stated\",\"change_as_written\":\"not stated\",\"evidence_quote\":\"Seg 8 treated lesion: 2.1 cm (axial), was 2.4 cm.\"}],\"overall_assessment\":\"Treated segment 8 lesion without residual enhancement. No new lesion.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_002_03",
+  "raw": "{\"lesions\":[],\"overall_assessment\":\"Postoperative fibrosis without MRI evidence of local recurrence.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_002_04",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"L2\",\"current_size\":\"not stated\",\"previous_size\":\"not stated\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"14 July 2026\",\"change\":\"increased\",\"change_as_written\":\"enlarged\",\"evidence_quote\":\"The previously noted L2 marrow-replacing lesion has enlarged, now involving most of the vertebral body with mild posterior cortical bulging, without cord or cauda equina compression.\"}],\"overall_assessment\":\"Progressive L2 osseous metastasis.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_002_05",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"T1\",\"location_as_written\":\"R breast 10:00\",\"current_size\":\"18 x 15 mm\",\"previous_size\":\"34 x 28 mm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"2026-05-11\",\"change\":\"decreased\",\"change_as_written\":\"decreased\",\"evidence_quote\":\"T1 | R breast 10:00 mass | 18 x 15 mm axial | 34 x 28 mm | decreased\"},{\"label_as_written\":\"T2\",\"location_as_written\":\"R axilla level I node\",\"current_size\":\"12 mm\",\"previous_size\":\"21 mm\",\"measurement_plane\":\"short axis\",\"comparison_date\":\"2026-05-11\",\"change\":\"decreased\",\"change_as_written\":\"smaller\",\"evidence_quote\":\"T2 | R axilla level I node | 12 mm short axis | 21 mm short axis | smaller\"},{\"label_as_written\":\"NT1\",\"location_as_written\":\"R breast 9:00\",\"current_size\":\"not stated\",\"previous_size\":\"7 mm\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"2026-05-11\",\"change\":\"resolved\",\"change_as_written\":\"resolved\",\"evidence_quote\":\"NT1 | R breast 9:00 satellite nodule | not seen | 7 mm | resolved\"}],\"overall_assessment\":\"Partial response of right breast cancer; satellite nodule no longer visualized.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_002_06",
+  "raw": "{\"lesions\":[],\"overall_assessment\":\"No evidence of intracranial metastatic disease.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_002_07",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"posterior compartment adjacent to the surgical bed\",\"current_size\":\"2.3 x 1.9 cm\",\"previous_size\":\"1.1 x 0.9 cm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"2026-02-27\",\"change\":\"increased\",\"change_as_written\":\"increased\",\"evidence_quote\":\"Within the posterior compartment adjacent to the surgical bed there is a lobulated T2 hyperintense enhancing nodule measuring 2.3 x 1.9 cm in the axial plane, previously 1.1 x 0.9 cm on 2026-02-27, increased.\"}],\"overall_assessment\":\"Enlarging enhancing nodule in the posterior compartment, suspicious for local recurrence.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_002_08",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"Lesion 1\",\"location_as_written\":\"left peripheral zone posterolateral mid gland\",\"current_size\":\"11 mm\",\"previous_size\":\"not stated\",\"measurement_plane\":\"axial\",\"comparison_date\":\"not stated\",\"change\":\"not stated\",\"change_as_written\":\"not stated\",\"evidence_quote\":\"Lesion 1: left peripheral zone posterolateral mid gland, 11 mm (axial T2), markedly hypointense, restricted diffusion, focal early enhancement.\"}],\"overall_assessment\":\"Lesion 1 PI-RADS 5, highly suspicious for clinically significant cancer.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_002_09",
+  "raw": "{\"lesions\":[],\"overall_assessment\":\"No MRI evidence of renal neoplasm.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_002_10",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"Segment 6\",\"current_size\":\"3.4 x 2.8 cm\",\"previous_size\":\"4.6 x 3.9 cm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"09/09/2026\",\"change\":\"decreased\",\"change_as_written\":\"decreased\",\"evidence_quote\":\"Segment 6 metastasis measures 3.4 x 2.8 cm axial, previously 4.6 x 3.9 cm, decreased.\"},{\"label_as_written\":\"not stated\",\"location_as_written\":\"Segment 4A\",\"current_size\":\"1.5 cm\",\"previous_size\":\"not stated\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"09/09/2026\",\"change\":\"stable\",\"change_as_written\":\"stable\",\"evidence_quote\":\"Segment 4A metastasis is stable at 1.5 cm.\"}],\"overall_assessment\":\"Partial treatment response. Segment 4A lesion stable. No new hepatic metastasis.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_003_01",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"left cerebellar hemisphere\",\"current_size\":\"6 mm\",\"previous_size\":\"11 mm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"2026-05-02\",\"change\":\"decreased\",\"change_as_written\":\"decreased\",\"evidence_quote\":\"The enhancing lesion in the left cerebellar hemisphere now measures 6 mm (axial), previously 11 mm, decreased.\"}],\"overall_assessment\":\"Decreasing treated left cerebellar metastasis without new intracranial disease.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_003_02",
+  "raw": "{\"lesions\":[],\"overall_assessment\":\"No MRI evidence of hepatic metastatic disease.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_003_03",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"T1\",\"location_as_written\":\"right parietal cortex\",\"current_size\":\"14 mm\",\"previous_size\":\"9 mm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"2026-07-30\",\"change\":\"increased\",\"change_as_written\":\"increased\",\"evidence_quote\":\"T1 | right parietal cortex | 14 mm | prior 9 mm | increased\"},{\"label_as_written\":\"T2\",\"location_as_written\":\"left occipital lobe\",\"current_size\":\"7 mm\",\"previous_size\":\"7 mm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"2026-07-30\",\"change\":\"stable\",\"change_as_written\":\"stable\",\"evidence_quote\":\"T2 | left occipital lobe | 7 mm | prior 7 mm | stable\"},{\"label_as_written\":\"not stated\",\"location_as_written\":\"right insula\",\"current_size\":\"4 mm\",\"previous_size\":\"not stated\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"2026-07-30\",\"change\":\"new\",\"change_as_written\":\"new\",\"evidence_quote\":\"A new 4 mm enhancing focus is seen in the right insula.\"}],\"overall_assessment\":\"enlarging right parietal lesion and new right insular focus, concerning for progression.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_003_04",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"posterior wall of the low rectum, 4 cm from the anal verge\",\"current_size\":\"1.8 cm\",\"previous_size\":\"4.6 cm\",\"measurement_plane\":\"sagittal\",\"comparison_date\":\"2026-05-21\",\"change\":\"decreased\",\"change_as_written\":\"decreased\",\"evidence_quote\":\"Primary: Residual intermediate-signal thickening at the posterior wall of the low rectum, 4 cm from the anal verge, measures 1.8 cm in craniocaudal extent (sagittal), previously 4.6 cm; decreased, with predominant low T2 signal fibrosis.\"}],\"overall_assessment\":\"Partial response of the rectal primary, mrTRG 3.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_003_05",
+  "raw": "{\"lesions\":[],\"overall_assessment\":\"Post-treatment changes in the right breast without MRI evidence of recurrent malignancy (BI-RADS 2).\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_003_06",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"Observation A\",\"location_as_written\":\"segment 8 dome\",\"current_size\":\"2.4 cm\",\"previous_size\":\"1.7 cm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"2026-06-14\",\"change\":\"increased\",\"change_as_written\":\"increased\",\"evidence_quote\":\"Observation A, segment 8 dome: arterial phase hyperenhancement with washout and capsule, 2.4 cm (axial), previously 1.7 cm, increased; LR-5.\"},{\"label_as_written\":\"Observation B\",\"location_as_written\":\"segment 5\",\"current_size\":\"0.9 cm\",\"previous_size\":\"not stated\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"2026-06-14\",\"change\":\"new\",\"change_as_written\":\"new\",\"evidence_quote\":\"Observation B, segment 5: 0.9 cm arterial hyperenhancing focus without washout, new since prior; LR-4.\"}],\"overall_assessment\":\"Growing LR-5 observation in segment 8 consistent with HCC; new LR-4 segment 5 observation.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_003_07",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"posterior compartment, deep to the scar near the biceps femoris\",\"current_size\":\"1.3 x 1.1 cm\",\"previous_size\":\"not stated\",\"measurement_plane\":\"axial\",\"comparison_date\":\"2026-06-02\",\"change\":\"new\",\"change_as_written\":\"new\",\"evidence_quote\":\"Within the posterior compartment, deep to the scar near the biceps femoris, there is a new 1.3 x 1.1 cm T2 hyperintense enhancing nodule, axial images.\"}],\"overall_assessment\":\"New enhancing nodule in the posterior compartment, suspicious for local recurrence.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_003_08",
+  "raw": "{\"lesions\":[],\"overall_assessment\":\"No intracranial metastasis.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_003_09",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"Lesion 1\",\"location_as_written\":\"left mid peripheral zone, posterolateral\",\"current_size\":\"9 mm\",\"previous_size\":\"not stated\",\"measurement_plane\":\"axial\",\"comparison_date\":\"2025-12-09\",\"change\":\"stable\",\"change_as_written\":\"stable\",\"evidence_quote\":\"Lesion 1: left mid peripheral zone, posterolateral, 9 mm on axial T2, stable.\"}],\"overall_assessment\":\"Stable PI-RADS 4 left mid peripheral zone lesion; no extraprostatic extension.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_003_10",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"anterior cervical lip\",\"current_size\":\"1.1 cm\",\"previous_size\":\"3.9 cm\",\"measurement_plane\":\"sagittal\",\"comparison_date\":\"2026-07-07\",\"change\":\"decreased\",\"change_as_written\":\"decreased\",\"evidence_quote\":\"Cervix: residual T2 intermediate signal at the anterior cervical lip measures 1.1 cm (sagittal), previously 3.9 cm, decreased; no parametrial invasion.\"},{\"label_as_written\":\"not stated\",\"location_as_written\":\"right external iliac node\",\"current_size\":\"not stated\",\"previous_size\":\"1.6 cm\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"2026-07-07\",\"change\":\"resolved\",\"change_as_written\":\"resolved\",\"evidence_quote\":\"The right external iliac node, 1.6 cm short axis on the July examination, has resolved.\"}],\"overall_assessment\":\"Marked response; small residual cervical lesion and resolved right external iliac adenopathy.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_004_01",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"segment 8\",\"current_size\":\"2.3 x 1.9 cm\",\"previous_size\":\"1.6 x 1.4 cm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"03/21/2026\",\"change\":\"increased\",\"change_as_written\":\"increased in size\",\"evidence_quote\":\"In segment 8, a hypoenhancing lesion with peripheral restricted diffusion now measures 2.3 x 1.9 cm on axial hepatobiliary-phase images, previously 1.6 x 1.4 cm, increased in size.\"}],\"overall_assessment\":\"Enlarging segment 8 hepatic metastasis, consistent with progression.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_004_02",
+  "raw": "{\"lesions\":[],\"overall_assessment\":\"No evidence of intracranial metastatic disease.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_004_03",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"L1\",\"location_as_written\":\"right occipital lobe\",\"current_size\":\"6 mm\",\"previous_size\":\"11 mm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"05/27/2026\",\"change\":\"decreased\",\"change_as_written\":\"decreased\",\"evidence_quote\":\"L1 | right occipital lobe | 6 mm | prior 11 mm | decreased\"},{\"label_as_written\":\"L2\",\"location_as_written\":\"left superior frontal gyrus\",\"current_size\":\"9 mm\",\"previous_size\":\"9 mm\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"05/27/2026\",\"change\":\"stable\",\"change_as_written\":\"stable\",\"evidence_quote\":\"L2 | left superior frontal gyrus | 9 mm | prior 9 mm | stable\"},{\"label_as_written\":\"L3\",\"location_as_written\":\"left cerebellar hemisphere\",\"current_size\":\"5 mm\",\"previous_size\":\"not stated\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"05/27/2026\",\"change\":\"new\",\"change_as_written\":\"new\",\"evidence_quote\":\"L3 | left cerebellar hemisphere | 5 mm | prior none | new\"}],\"overall_assessment\":\"Mixed response: treated right occipital metastasis smaller, left frontal lesion unchanged, and a new left cerebellar metastasis.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_004_04",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"low rectum at 4 to 7 o'clock, 3 cm from the anal verge\",\"current_size\":\"not stated\",\"previous_size\":\"not stated\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"02/09/2026\",\"change\":\"decreased\",\"change_as_written\":\"markedly regressed\",\"evidence_quote\":\"Tumor in the low rectum at 4 to 7 o'clock, 3 cm from the anal verge, is now predominantly low T2 signal with a thin residual intermediate-signal component; size is difficult to measure accurately due to fibrosis. Compared with baseline it has markedly regressed.\"}],\"overall_assessment\":\"Good but incomplete response of the low rectal tumor (mrTRG 2).\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_004_05",
+  "raw": "{\"lesions\":[],\"overall_assessment\":\"No MRI evidence of malignancy.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_004_06",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"T9 vertebral body\",\"current_size\":\"2.1 cm\",\"previous_size\":\"1.4 cm\",\"measurement_plane\":\"sagittal\",\"comparison_date\":\"07/11/2026\",\"change\":\"increased\",\"change_as_written\":\"increased\",\"evidence_quote\":\"T9 vertebral body: T1-hypointense enhancing metastasis measuring 2.1 cm craniocaudal on sagittal images (1.4 cm on the July MRI), increased, with new mild posterior cortical bulge but no cord compression.\"},{\"label_as_written\":\"not stated\",\"location_as_written\":\"L2 right pedicle\",\"current_size\":\"0.9 cm\",\"previous_size\":\"0.9 cm\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"07/11/2026\",\"change\":\"stable\",\"change_as_written\":\"stable\",\"evidence_quote\":\"L2 right pedicle: lesion is again seen, 0.9 cm, previously 0.9 cm, stable.\"}],\"overall_assessment\":\"Progression of T9 osseous metastasis with early posterior cortical expansion; stable L2 lesion.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_004_07",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"Lesion 1\",\"location_as_written\":\"L posterolateral PZ, mid gland\",\"current_size\":\"8 mm\",\"previous_size\":\"8 mm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"11/2025\",\"change\":\"stable\",\"change_as_written\":\"unchanged\",\"evidence_quote\":\"Lesion 1: L posterolateral PZ, mid gland, 8 mm axial (prev 8 mm), unchanged.\"}],\"overall_assessment\":\"Known L PZ lesion unchanged, PI-RADS 3. No new suspicious lesion.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_004_08",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"Observation A\",\"location_as_written\":\"segment 7\",\"current_size\":\"3.4 cm\",\"previous_size\":\"3.6 cm\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"06/30/2026\",\"change\":\"decreased\",\"change_as_written\":\"decreased\",\"evidence_quote\":\"Observation A, segment 7: treated lesion now 3.4 cm (previously 3.6 cm), decreased, with thin peripheral nodular arterial enhancement in the posterior margin indicating residual viable tumor.\"},{\"label_as_written\":\"Observation B\",\"location_as_written\":\"segment 4a\",\"current_size\":\"not stated\",\"previous_size\":\"1.2 cm\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"06/30/2026\",\"change\":\"resolved\",\"change_as_written\":\"no longer visualized\",\"evidence_quote\":\"Observation B, segment 4a: the 1.2 cm LR-4 observation seen on the comparison study is no longer visualized.\"}],\"overall_assessment\":\"Observation A LR-TR Viable with small residual nodular enhancement. Observation B resolved.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_004_09",
+  "raw": "{\"lesions\":[],\"overall_assessment\":\"No MRI evidence of local recurrence.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_004_10",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"posterior lip of the cervix\",\"current_size\":\"4.6 x 3.8 cm\",\"previous_size\":\"not stated\",\"measurement_plane\":\"sagittal\",\"comparison_date\":\"not stated\",\"change\":\"not stated\",\"change_as_written\":\"not stated\",\"evidence_quote\":\"A mass centered on the posterior lip of the cervix measures 4.6 x 3.8 cm on sagittal T2-weighted images.\"}],\"overall_assessment\":\"Cervical carcinoma measuring 4.6 cm with suspected early left parametrial invasion; no suspicious adenopathy.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_005_01",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"Lesion 1\",\"location_as_written\":\"left frontal lobe\",\"current_size\":\"9 x 7 mm\",\"previous_size\":\"14 x 11 mm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"03/14/2026\",\"change\":\"decreased\",\"change_as_written\":\"decreased\",\"evidence_quote\":\"Lesion 1 | left frontal lobe | 9 x 7 mm | 14 x 11 mm | decreased\"},{\"label_as_written\":\"Lesion 2\",\"location_as_written\":\"right cerebellar hemisphere\",\"current_size\":\"4 mm\",\"previous_size\":\"4 mm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"03/14/2026\",\"change\":\"stable\",\"change_as_written\":\"stable\",\"evidence_quote\":\"Lesion 2 | right cerebellar hemisphere | 4 mm | 4 mm | stable\"},{\"label_as_written\":\"Lesion 3\",\"location_as_written\":\"right parietal cortex\",\"current_size\":\"6 mm\",\"previous_size\":\"not stated\",\"measurement_plane\":\"axial\",\"comparison_date\":\"03/14/2026\",\"change\":\"new\",\"change_as_written\":\"new\",\"evidence_quote\":\"Lesion 3 | right parietal cortex | 6 mm | none | new\"}],\"overall_assessment\":\"Mixed response: two treated metastases decreased or stable, one new right parietal metastasis.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_005_02",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"Observation A\",\"location_as_written\":\"segment IVa\",\"current_size\":\"2.3 cm\",\"previous_size\":\"1.6 cm\",\"measurement_plane\":\"axial\",\"comparison_date\":\"2026-04-18\",\"change\":\"increased\",\"change_as_written\":\"increased\",\"evidence_quote\":\"Observation A, segment IVa, now measures 2.3 cm (axial arterial phase), previously 1.6 cm, with washout and enhancing capsule; this has increased.\"}],\"overall_assessment\":\"Enlarging segment IVa observation, LR-5. Ablation zone without residual tumor.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_005_03",
+  "raw": "{\"lesions\":[],\"overall_assessment\":\"No clinically significant lesion identified (PI-RADS 2 overall).\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_005_04",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"right breast at 10 o'clock, 4 cm from nipple\",\"current_size\":\"2.1 x 1.2 x 1.0 cm\",\"previous_size\":\"3.4 x 2.8 x 2.5 cm\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"07/09/2026\",\"change\":\"decreased\",\"change_as_written\":\"decreased in size\",\"evidence_quote\":\"Right breast 10 o'clock mass corrected to 2.1 x 1.2 x 1.0 cm (previously 3.4 x 2.8 x 2.5 cm); decreased in size.\"}],\"overall_assessment\":\"Marked interval decrease of the right breast cancer, consistent with treatment response.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_005_05",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"T9\",\"current_size\":\"2.4 cm\",\"previous_size\":\"2.4 cm\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"08/02/26\",\"change\":\"stable\",\"change_as_written\":\"unchanged\",\"evidence_quote\":\"T9 VB lesion 2.4 cm (prev 2.4 cm), unchanged.\"},{\"label_as_written\":\"not stated\",\"location_as_written\":\"L2\",\"current_size\":\"1.1 cm\",\"previous_size\":\"not stated\",\"measurement_plane\":\"sag\",\"comparison_date\":\"08/02/26\",\"change\":\"new\",\"change_as_written\":\"New\",\"evidence_quote\":\"New L2 lesion, 1.1 cm sag T1.\"},{\"label_as_written\":\"not stated\",\"location_as_written\":\"S1\",\"current_size\":\"not stated\",\"previous_size\":\"not stated\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"08/02/26\",\"change\":\"resolved\",\"change_as_written\":\"no longer visible\",\"evidence_quote\":\"Known S1 lesion no longer visible.\"}],\"overall_assessment\":\"Interval new L2 metastasis; T9 stable; S1 resolved.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_005_06",
+  "raw": "{\"lesions\":[],\"overall_assessment\":\"No evidence of recurrent pancreatic adenocarcinoma.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_005_07",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"posterior wall of the right temporal resection cavity\",\"current_size\":\"not stated\",\"previous_size\":\"not stated\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"2026-07-01\",\"change\":\"increased\",\"change_as_written\":\"larger than prior\",\"evidence_quote\":\"Nodular enhancement along the posterior wall of the right temporal resection cavity, not measurable due to adjacent blood products, appears larger than prior, with mildly elevated rCBV.\"}],\"overall_assessment\":\"Increased nodular enhancement at the posterior right temporal resection margin, concerning for progression; treatment effect less likely.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_005_08",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"not stated\",\"location_as_written\":\"vastus lateralis\",\"current_size\":\"7.8 x 5.1 x 4.9 cm\",\"previous_size\":\"7.6 x 5.0 x 4.8 cm\",\"measurement_plane\":\"CC x AP x TR\",\"comparison_date\":\"06/11/2026\",\"change\":\"stable\",\"change_as_written\":\"essentially stable\",\"evidence_quote\":\"Mass in the vastus lateralis measures 7.8 x 5.1 x 4.9 cm (CC x AP x TR), previously 7.6 x 5.0 x 4.8 cm on 06/11/2026; essentially stable.\"}],\"overall_assessment\":\"Stable left thigh sarcoma with increased necrosis.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_005_09",
+  "raw": "{\"lesions\":[],\"overall_assessment\":\"No intracranial metastatic disease.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_imaging_005_10",
+  "raw": "{\"lesions\":[{\"label_as_written\":\"Target 1\",\"location_as_written\":\"segment VIII\",\"current_size\":\"3.2 cm\",\"previous_size\":\"4.5 cm\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"09/15/2026\",\"change\":\"decreased\",\"change_as_written\":\"smaller\",\"evidence_quote\":\"Target 1 (segment VIII) 3.2 cm, was 4.5 cm — smaller.\"},{\"label_as_written\":\"Target 2\",\"location_as_written\":\"segment V\",\"current_size\":\"1.8 cm\",\"previous_size\":\"1.8 cm\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"09/15/2026\",\"change\":\"stable\",\"change_as_written\":\"no change\",\"evidence_quote\":\"Target 2 (segment V) — 1.8 cm on prior, now 1.8 cm, no change.\"},{\"label_as_written\":\"not stated\",\"location_as_written\":\"Segment III\",\"current_size\":\"not stated\",\"previous_size\":\"0.6 cm\",\"measurement_plane\":\"not stated\",\"comparison_date\":\"09/15/2026\",\"change\":\"resolved\",\"change_as_written\":\"no longer seen\",\"evidence_quote\":\"Segment III lesion previously 0.6 cm no longer seen.\"}],\"overall_assessment\":\"Partial response of hepatic metastases.\"}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_001_01",
+  "raw": "{\"findings\":[{\"gene\":\"KRAS\",\"alteration\":\"c.34G>T (p.G12C)\",\"result\":\"detected\",\"vaf\":\"18.4%\",\"evidence_quote\":\"Variants reported: KRAS c.34G>T (p.G12C), variant allele fraction 18.4%.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_001_02",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_001_03",
+  "raw": "{\"findings\":[{\"gene\":\"KRAS\",\"alteration\":\"not stated\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"KRAS | - | No pathogenic variant detected | -\"},{\"gene\":\"BRAF\",\"alteration\":\"V600E\",\"result\":\"detected\",\"vaf\":\"21%\",\"evidence_quote\":\"BRAF | V600E | Detected | 21%\"},{\"gene\":\"MLH1\",\"alteration\":\"promoter hypermethylation\",\"result\":\"detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"MLH1 promoter hypermethylation: detected\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_001_04",
+  "raw": "{\"findings\":[{\"gene\":\"ROS1\",\"alteration\":\"CD74::ROS1\",\"result\":\"detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"Result: CD74::ROS1 fusion detected (CD74 exon 6 to ROS1 exon 34), 412 unique supporting reads.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_001_05",
+  "raw": "{\"findings\":[{\"gene\":\"ESR1\",\"alteration\":\"Y537S\",\"result\":\"detected\",\"vaf\":\"3.2%\",\"evidence_quote\":\"ESR1 Y537S detected at 3.2% VAF.\"},{\"gene\":\"PIK3CA\",\"alteration\":\"H1047R\",\"result\":\"detected\",\"vaf\":\"0.9%\",\"evidence_quote\":\"PIK3CA H1047R detected, VAF 0.9%.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_001_06",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_001_07",
+  "raw": "{\"findings\":[{\"gene\":\"EGFR\",\"alteration\":\"not stated\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"Result: No EGFR mutation detected.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_001_08",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_001_09",
+  "raw": "{\"findings\":[{\"gene\":\"MET\",\"alteration\":\"exon 14 skipping\",\"result\":\"indeterminate\",\"vaf\":\"not stated\",\"evidence_quote\":\"MET exon 14 skipping: indeterminate (RNA coverage below threshold; repeat testing at laboratory discretion)\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_001_10",
+  "raw": "{\"findings\":[{\"gene\":\"IDH1\",\"alteration\":\"c.395G>A (p.R132H)\",\"result\":\"detected\",\"vaf\":\"41%\",\"evidence_quote\":\"IDH1 c.395G>A (p.R132H): detected, VAF 41%.\"},{\"gene\":\"CDKN2A\",\"alteration\":\"homozygous deletion\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"CDKN2A homozygous deletion: not detected.\"},{\"gene\":\"EGFR\",\"alteration\":\"amplification\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"EGFR amplification: not detected.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_002_01",
+  "raw": "{\"findings\":[{\"gene\":\"MET\",\"alteration\":\"exon 14 skipping (c.3028+1G>T)\",\"result\":\"detected\",\"vaf\":\"11.4%\",\"evidence_quote\":\"Result: MET exon 14 skipping (c.3028+1G>T) detected, VAF 11.4%.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_002_02",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_002_03",
+  "raw": "{\"findings\":[{\"gene\":\"IDH1\",\"alteration\":\"c.395G>A (p.R132H)\",\"result\":\"detected\",\"vaf\":\"38%\",\"evidence_quote\":\"IDH1 c.395G>A (p.R132H): detected, VAF 38%.\"},{\"gene\":\"CDKN2A\",\"alteration\":\"homozygous deletion\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"CDKN2A: homozygous deletion not detected.\"},{\"gene\":\"TERT\",\"alteration\":\"c.-124C>T\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"TERT promoter c.-124C>T: absent.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_002_04",
+  "raw": "{\"findings\":[{\"gene\":\"ALK\",\"alteration\":\"EML4::ALK\",\"result\":\"detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"Corrected result: EML4::ALK fusion (EML4 exon 13 to ALK exon 20) identified, 412 junction-spanning reads.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_002_05",
+  "raw": "{\"findings\":[{\"gene\":\"ESR1\",\"alteration\":\"p.Y537S\",\"result\":\"detected\",\"vaf\":\"2.3%\",\"evidence_quote\":\"Plasma: ESR1 p.Y537S detected, VAF 2.3%.\"},{\"gene\":\"PIK3CA\",\"alteration\":\"p.H1047R\",\"result\":\"detected\",\"vaf\":\"0.8%\",\"evidence_quote\":\"PIK3CA p.H1047R detected, VAF 0.8%.\"},{\"gene\":\"AKT1\",\"alteration\":\"p.E17K\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"AKT1 p.E17K not detected.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_002_06",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_002_07",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_002_08",
+  "raw": "{\"findings\":[{\"gene\":\"ERBB2\",\"alteration\":\"amplification\",\"result\":\"detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"ERBB2 amplification, estimated copy number 18, detected.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_002_09",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_002_10",
+  "raw": "{\"findings\":[{\"gene\":\"NPM1\",\"alteration\":\"c.860_863dupTCTG (type A)\",\"result\":\"detected\",\"vaf\":\"41%\",\"evidence_quote\":\"NPM1 | c.860_863dupTCTG (type A) detected | VAF 41%\"},{\"gene\":\"FLT3\",\"alteration\":\"internal tandem duplication\",\"result\":\"detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"FLT3 | internal tandem duplication detected | allelic ratio 0.6\"},{\"gene\":\"IDH2\",\"alteration\":\"p.R140Q\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"IDH2 | p.R140Q not detected | —\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_003_01",
+  "raw": "{\"findings\":[{\"gene\":\"EGFR\",\"alteration\":\"exon 19 deletion (p.E746_A750del)\",\"result\":\"detected\",\"vaf\":\"18.4%\",\"evidence_quote\":\"EGFR exon 19 deletion (p.E746_A750del), VAF 18.4%.\"},{\"gene\":\"TP53\",\"alteration\":\"c.524G>A (p.R175H)\",\"result\":\"detected\",\"vaf\":\"21%\",\"evidence_quote\":\"TP53 c.524G>A (p.R175H), VAF 21%.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_003_02",
+  "raw": "{\"findings\":[{\"gene\":\"MLH1\",\"alteration\":\"promoter hypermethylation\",\"result\":\"detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"MLH1 promoter hypermethylation: present (methylation index 42% by pyrosequencing).\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_003_03",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_003_04",
+  "raw": "{\"findings\":[{\"gene\":\"IDH1\",\"alteration\":\"c.395G>A (p.R132H)\",\"result\":\"detected\",\"vaf\":\"0.31\",\"evidence_quote\":\"Targeted sequencing: IDH1 c.395G>A (p.R132H), allele fraction 0.31.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_003_05",
+  "raw": "{\"findings\":[{\"gene\":\"BRAF\",\"alteration\":\"c.1798_1799delinsAA p.V600K\",\"result\":\"detected\",\"vaf\":\"27%\",\"evidence_quote\":\"BRAF c.1798_1799delinsAA p.V600K — VAF 27%\"},{\"gene\":\"NRAS\",\"alteration\":\"Q61\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"NRAS Q61 — neg\"},{\"gene\":\"TERT\",\"alteration\":\"promoter c.-124C>T\",\"result\":\"detected\",\"vaf\":\"19%\",\"evidence_quote\":\"TERT promoter c.-124C>T — VAF 19%\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_003_06",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_003_07",
+  "raw": "{\"findings\":[{\"gene\":\"ROS1\",\"alteration\":\"CD74::ROS1\",\"result\":\"detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"Anchored multiplex RNA sequencing identified a CD74::ROS1 fusion (CD74 exon 6 to ROS1 exon 34), supported by 412 unique reads; the fusion-to-housekeeping transcript ratio is 0.08.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_003_08",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_003_09",
+  "raw": "{\"findings\":[{\"gene\":\"KRAS\",\"alteration\":\"c.35G>A (p.G12D)\",\"result\":\"detected\",\"vaf\":\"3.2%\",\"evidence_quote\":\"Finding: KRAS c.35G>A (p.G12D) detected at variant allele frequency 3.2%.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_003_10",
+  "raw": "{\"findings\":[{\"gene\":\"KIT\",\"alteration\":\"exon 11\",\"result\":\"detected\",\"vaf\":\"41%\",\"evidence_quote\":\"KIT | exon 11 | p.W557_K558del | 41%\"},{\"gene\":\"KIT\",\"alteration\":\"exon 9\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"KIT | exon 9 | p.A502_Y503dup not detected | —\"},{\"gene\":\"PDGFRA\",\"alteration\":\"exon 18\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"PDGFRA | exon 18 | p.D842V not detected | —\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_004_01",
+  "raw": "{\"findings\":[{\"gene\":\"EGFR\",\"alteration\":\"exon 19 deletion (p.E746_A750del)\",\"result\":\"detected\",\"vaf\":\"18.2%\",\"evidence_quote\":\"Results: EGFR exon 19 deletion (p.E746_A750del) detected; variant allele fraction 18.2%.\"},{\"gene\":\"TP53\",\"alteration\":\"c.743G>A (p.R248Q)\",\"result\":\"detected\",\"vaf\":\"21.0%\",\"evidence_quote\":\"TP53 c.743G>A (p.R248Q) detected, VAF 21.0%.\"},{\"gene\":\"ALK\",\"alteration\":\"fusion\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"ALK fusion by RNA: not detected.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_004_02",
+  "raw": "{\"findings\":[{\"gene\":\"KRAS\",\"alteration\":\"c.35G>T (p.G12V)\",\"result\":\"detected\",\"vaf\":\"34%\",\"evidence_quote\":\"KRAS c.35G>T (p.G12V) was identified at an allele frequency of 34%.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_004_03",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_004_04",
+  "raw": "{\"findings\":[{\"gene\":\"ESR1\",\"alteration\":\"p.Y537S\",\"result\":\"detected\",\"vaf\":\"2.4%\",\"evidence_quote\":\"ESR1 | p.Y537S | Detected | 2.4%\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_004_05",
+  "raw": "{\"findings\":[{\"gene\":\"BRAF\",\"alteration\":\"c.1799T>A p.V600E\",\"result\":\"detected\",\"vaf\":\"41%\",\"evidence_quote\":\"BRAF: c.1799T>A p.V600E DETECTED (VAF 41%).\"},{\"gene\":\"NRAS\",\"alteration\":\"not stated\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"NRAS exons 2-4: no variant detected.\"},{\"gene\":\"TERT\",\"alteration\":\"c.-124C>T\",\"result\":\"detected\",\"vaf\":\"38%\",\"evidence_quote\":\"TERT promoter c.-124C>T present, VAF 38%.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_004_06",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_004_07",
+  "raw": "{\"findings\":[{\"gene\":\"SSX2\",\"alteration\":\"SS18::SSX2\",\"result\":\"detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"Targeted RNA sequencing (anchored multiplex PCR): SS18::SSX2 fusion identified, joining SS18 exon 10 to SSX2 exon 6, with 312 unique supporting reads.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_004_08",
+  "raw": "{\"findings\":[{\"gene\":\"POLE\",\"alteration\":\"c.857C>G (p.P286R)\",\"result\":\"detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"POLE exonuclease domain: c.857C>G (p.P286R) detected. Allele fraction is not reported by this targeted assay.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_004_09",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_004_10",
+  "raw": "{\"findings\":[{\"gene\":\"FGFR3\",\"alteration\":\"c.746C>G (p.S249C)\",\"result\":\"detected\",\"vaf\":\"27%\",\"evidence_quote\":\"FGFR3 c.746C>G (p.S249C) detected, allele fraction 27%.\"},{\"gene\":\"ERBB2\",\"alteration\":\"not stated\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"ERBB2 copy number 2.1 (no amplification; threshold ≥6).\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_005_01",
+  "raw": "{\"findings\":[{\"gene\":\"EGFR\",\"alteration\":\"c.2390G>C (p.C797S)\",\"result\":\"detected\",\"vaf\":\"0.9%\",\"evidence_quote\":\"Findings: EGFR c.2390G>C (p.C797S) detected at a variant allele fraction of 0.9%.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_005_02",
+  "raw": "{\"findings\":[{\"gene\":\"MLH1\",\"alteration\":\"promoter hypermethylation\",\"result\":\"detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"Methylation-specific PCR on tumor block A4, tumor content approximately 60%, shows MLH1 promoter hypermethylation.\"},{\"gene\":\"BRAF\",\"alteration\":\"c.1799T>A (p.V600E)\",\"result\":\"detected\",\"vaf\":\"27%\",\"evidence_quote\":\"Next-generation sequencing of the same block identified BRAF c.1799T>A (p.V600E) at a variant allele fraction of 27%.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_005_03",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_005_04",
+  "raw": "{\"findings\":[{\"gene\":\"MGMT\",\"alteration\":\"promoter methylation\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"MGMT promoter methylation | not detected (mean 3% across 4 CpG sites; cutoff 10%)\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_005_05",
+  "raw": "{\"findings\":[{\"gene\":\"ALK\",\"alteration\":\"EML4::ALK\",\"result\":\"detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"EML4::ALK fusion DETECTED (EML4 ex13 – ALK ex20, var 1); 412 junction reads, ALK 3'/5' expression imbalance ratio 8.6.\"},{\"gene\":\"ROS1\",\"alteration\":\"rearrangement\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"ROS1 rearrangement: not detected.\"},{\"gene\":\"RET\",\"alteration\":\"rearrangement\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"RET rearrangement: not detected.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_005_06",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_005_07",
+  "raw": "{\"findings\":[{\"gene\":\"BRAF\",\"alteration\":\"c.1798_1799delinsAA (p.V600K)\",\"result\":\"detected\",\"vaf\":\"44%\",\"evidence_quote\":\"In the current nodal specimen, a BRAF c.1798_1799delinsAA (p.V600K) variant is present, VAF 44%.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_005_08",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_005_09",
+  "raw": "{\"findings\":[{\"gene\":\"TP53\",\"alteration\":\"c.818G>A (p.R273H)\",\"result\":\"detected\",\"vaf\":\"81%\",\"evidence_quote\":\"TP53 c.818G>A (p.R273H), VAF 81% — detected.\"},{\"gene\":\"BRCA1\",\"alteration\":\"c.5266dupC (p.Gln1756Profs*74)\",\"result\":\"detected\",\"vaf\":\"64%\",\"evidence_quote\":\"BRCA1 c.5266dupC (p.Gln1756Profs*74), VAF 64% — detected.\"},{\"gene\":\"CCNE1\",\"alteration\":\"amplification\",\"result\":\"not detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"CCNE1 amplification: not detected (estimated copy number 2.1).\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_molecular_005_10",
+  "raw": "{\"findings\":[{\"gene\":\"NTRK3\",\"alteration\":\"ETV6::NTRK3\",\"result\":\"detected\",\"vaf\":\"not stated\",\"evidence_quote\":\"Targeted RNA sequencing of the current cell block shows an ETV6::NTRK3 fusion (ETV6 exon 5 joined to NTRK3 exon 15), supported by 186 unique reads.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_001_01",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Prostatic acinar adenocarcinoma\",\"site\":\"Right base\",\"grade\":\"Gleason score 3+4=7 (Grade Group 2)\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"A. Right base, cores x2: Prostatic acinar adenocarcinoma, Gleason score 3+4=7 (Grade Group 2), involving 40% of submitted tissue.\"},{\"diagnosis\":\"Prostatic acinar adenocarcinoma\",\"site\":\"Left mid\",\"grade\":\"Gleason score 4+4=8 (Grade Group 4)\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"cribriform pattern\",\"evidence_quote\":\"C. Left mid, cores x2: Prostatic acinar adenocarcinoma, Gleason score 4+4=8 (Grade Group 4), cribriform pattern present.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_001_02",
+  "raw": "{\"findings\":[{\"diagnosis\":\"invasive adenocarcinoma\",\"site\":\"Sigmoid colon\",\"grade\":\"low grade\",\"differentiation\":\"moderately differentiated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"Sigmoid colon: invasive adenocarcinoma arising in tubulovillous adenoma, moderately differentiated, low grade, invading into submucosa (pT1).\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_001_03",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_001_04",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Typical carcinoid tumor\",\"site\":\"Lung, right upper lobe\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"Permanent sections — Lung, right upper lobe, wedge resection: Typical carcinoid tumor, 1.4 cm, solitary.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_001_05",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Endometrioid carcinoma\",\"site\":\"Uterus, endometrium\",\"grade\":\"FIGO grade 1\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"NSMP\",\"evidence_quote\":\"Uterus, endometrium: Endometrioid carcinoma, FIGO grade 1, NSMP (no specific molecular profile), invading 30% of myometrial thickness; cervix uninvolved.\"},{\"diagnosis\":\"Endometrioid carcinoma\",\"site\":\"Left ovary\",\"grade\":\"FIGO grade 2\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"Left ovary: Endometrioid carcinoma, FIGO grade 2, confined to the ovary, capsule intact.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_001_06",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_001_07",
+  "raw": "{\"findings\":[{\"diagnosis\":\"myxoid liposarcoma\",\"site\":\"R thigh\",\"grade\":\"FNCLCC grade 1\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"Resection 04/27/2026: R thigh, wide excision — myxoid liposarcoma, FNCLCC grade 1\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_001_08",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_001_09",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Clear cell renal cell carcinoma\",\"site\":\"left kidney\",\"grade\":\"WHO/ISUP grade 3\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"Kidney, left, partial nephrectomy: Clear cell renal cell carcinoma, WHO/ISUP grade 3\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_001_10",
+  "raw": "{\"findings\":[{\"diagnosis\":\"HPV-associated squamous cell carcinoma\",\"site\":\"Right palatine tonsil\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"nonkeratinizing type\",\"evidence_quote\":\"A. Right palatine tonsil, radical tonsillectomy: HPV-associated squamous cell carcinoma, nonkeratinizing type, 2.6 cm; margins negative, closest 3 mm.\"},{\"diagnosis\":\"Metastatic HPV-associated squamous cell carcinoma\",\"site\":\"Lymph nodes, right neck levels II-IV\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"B. Lymph nodes, right neck levels II-IV, dissection: Metastatic HPV-associated squamous cell carcinoma in 2 of 18 lymph nodes, largest deposit 2.1 cm; extranodal extension absent.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_002_01",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Endometrioid carcinoma\",\"site\":\"Endometrium\",\"grade\":\"FIGO grade 1\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"Endometrium, biopsy: Endometrioid carcinoma, FIGO grade 1.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_002_02",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_002_03",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Prostatic adenocarcinoma\",\"site\":\"LEFT BASE\",\"grade\":\"Gleason score 3+4=7 (Grade Group 2)\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"1. LEFT BASE, CORE: Prostatic adenocarcinoma, Gleason score 3+4=7 (Grade Group 2), involving 40% of one core.\"},{\"diagnosis\":\"Prostatic adenocarcinoma\",\"site\":\"RIGHT APEX\",\"grade\":\"Gleason score 4+4=8 (Grade Group 4)\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"cribriform pattern\",\"evidence_quote\":\"3. RIGHT APEX, CORES (2): Prostatic adenocarcinoma, Gleason score 4+4=8 (Grade Group 4), cribriform pattern, involving 2 of 2 cores (85%, 70%).\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_002_04",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Invasive non-mucinous adenocarcinoma\",\"site\":\"Right lower lobe\",\"grade\":\"not stated\",\"differentiation\":\"poorly differentiated\",\"diagnostic_qualifier\":\"solid predominant pattern\",\"evidence_quote\":\"Revised diagnosis: Right lower lobe, core biopsy: Invasive non-mucinous adenocarcinoma, solid predominant pattern, poorly differentiated.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_002_05",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_002_06",
+  "raw": "{\"findings\":[{\"diagnosis\":\"papillary thyroid carcinoma\",\"site\":\"R lobe\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"tall cell subtype\",\"evidence_quote\":\"R lobe: papillary thyroid carcinoma, tall cell subtype, 2.3 cm; extrathyroidal extension absent.\"},{\"diagnosis\":\"metastatic papillary thyroid carcinoma\",\"site\":\"LN, R central compartment (level VI)\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"LN, R central compartment (level VI): metastatic papillary thyroid carcinoma in 3/7 nodes, largest deposit 0.6 cm, no extranodal extension.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_002_07",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Leiomyosarcoma\",\"site\":\"Right posterior thigh, intramuscular\",\"grade\":\"FNCLCC grade: 2 of 3\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"Histologic type: Leiomyosarcoma\\nSite: Right posterior thigh, intramuscular\\nFNCLCC grade: 2 of 3\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_002_08",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_002_09",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Clear cell renal cell carcinoma\",\"site\":\"left kidney upper pole\",\"grade\":\"WHO/ISUP grade 2\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"Part 1, left kidney upper pole mass (3.1 cm): Clear cell renal cell carcinoma, WHO/ISUP grade 2.\"},{\"diagnosis\":\"Papillary renal cell carcinoma\",\"site\":\"left kidney lower pole\",\"grade\":\"WHO/ISUP grade 1\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"Part 2, left kidney lower pole mass (1.8 cm): Papillary renal cell carcinoma, WHO/ISUP grade 1.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_002_10",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Diffuse large B-cell lymphoma\",\"site\":\"Right level II cervical lymph node\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"germinal center B-cell type\",\"evidence_quote\":\"Diagnosis: Right level II cervical lymph node — Diffuse large B-cell lymphoma, germinal center B-cell type (Hans algorithm).\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_003_01",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Invasive adenocarcinoma\",\"site\":\"Sigmoid colon\",\"grade\":\"not stated\",\"differentiation\":\"moderately differentiated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"A. Sigmoid colon, anterior resection: Invasive adenocarcinoma, moderately differentiated, extending into pericolic fat.\"},{\"diagnosis\":\"Metastatic colorectal adenocarcinoma\",\"site\":\"Liver, segment VI\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"B. Liver, segment VI, wedge excision: Metastatic colorectal adenocarcinoma.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_003_02",
+  "raw": "{\"findings\":[{\"diagnosis\":\"minimally invasive follicular carcinoma\",\"site\":\"right thyroid lobe\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"Our interpretation: right thyroid lobe, minimally invasive follicular carcinoma, 2.6 cm.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_003_03",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_003_04",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Chromophobe renal cell carcinoma\",\"site\":\"Left kidney\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"eosinophilic variant\",\"evidence_quote\":\"Left kidney, partial nephrectomy: Chromophobe renal cell carcinoma, eosinophilic variant.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_003_05",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Endometrioid carcinoma\",\"site\":\"A uterus, endometrium\",\"grade\":\"FIGO grade 1\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"MMRd\",\"evidence_quote\":\"A uterus, endometrium | Endometrioid carcinoma, FIGO grade 1, molecular class MMRd | invades less than half of myometrium; MLH1/PMS2 loss\"},{\"diagnosis\":\"Endometrioid carcinoma\",\"site\":\"B left ovary\",\"grade\":\"FIGO grade 1\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"B left ovary | Endometrioid carcinoma, FIGO grade 1 | separate primary favored; no surface involvement\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_003_06",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_003_07",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Glioblastoma\",\"site\":\"right temporal lobe\",\"grade\":\"CNS WHO grade 4\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"IDH-wildtype\",\"evidence_quote\":\"Integrated diagnosis (right temporal lobe, resection): Glioblastoma, IDH-wildtype, CNS WHO grade 4.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_003_08",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_003_09",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Invasive melanoma\",\"site\":\"Skin, left upper back\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"superficial spreading type\",\"evidence_quote\":\"1. Skin, left upper back, excision: Invasive melanoma, superficial spreading type.\"},{\"diagnosis\":\"Basal cell carcinoma\",\"site\":\"Skin, right nasal ala\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"nodular pattern\",\"evidence_quote\":\"2. Skin, right nasal ala, shave: Basal cell carcinoma, nodular pattern, extending to deep margin.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_003_10",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Invasive non-mucinous adenocarcinoma\",\"site\":\"Lung, right lower lobe\",\"grade\":\"IASLC grade 2\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"acinar predominant\",\"evidence_quote\":\"Lung, right lower lobe, wedge: Invasive non-mucinous adenocarcinoma, acinar predominant (acinar 60%, papillary 25%, solid 15%), IASLC grade 2.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_004_01",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Endometrioid adenocarcinoma\",\"site\":\"Endometrium\",\"grade\":\"FIGO grade 1\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"Endometrium, biopsy: Endometrioid adenocarcinoma, FIGO grade 1.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_004_02",
+  "raw": "{\"findings\":[{\"diagnosis\":\"adenocarcinoma\",\"site\":\"Cecum\",\"grade\":\"low grade\",\"differentiation\":\"moderately differentiated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"Cecum, right hemicolectomy: adenocarcinoma, moderately differentiated, low grade, invading through muscularis propria into pericolic fat; twenty-two lymph nodes negative for carcinoma (0/22); margins free.\"},{\"diagnosis\":\"metastatic colorectal adenocarcinoma\",\"site\":\"Liver, segment VI\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"Liver, segment VI, wedge resection: metastatic colorectal adenocarcinoma, margin clear by 3 mm.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_004_03",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_004_04",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Acinar adenocarcinoma\",\"site\":\"Left base\",\"grade\":\"Gleason score 3+4=7 (Grade Group 2)\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"G | Left base | Acinar adenocarcinoma, Gleason score 3+4=7 (Grade Group 2), 40% of core, perineural invasion present\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_004_05",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_004_06",
+  "raw": "{\"findings\":[{\"diagnosis\":\"clear cell renal cell carcinoma\",\"site\":\"Left kidney, upper pole\",\"grade\":\"WHO/ISUP grade 3\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"Left kidney, upper pole (radical nephrectomy): clear cell renal cell carcinoma, WHO/ISUP grade 3, 6.1 cm, confined to kidney with focal renal sinus fat invasion.\"},{\"diagnosis\":\"chromophobe renal cell carcinoma\",\"site\":\"Left kidney, lower pole\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"eosinophilic variant\",\"evidence_quote\":\"Left kidney, lower pole, separate 1.4 cm nodule: chromophobe renal cell carcinoma, eosinophilic variant; WHO/ISUP grading not applicable.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_004_07",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Gastrointestinal stromal tumor\",\"site\":\"Stomach, greater curvature\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"spindle cell type\",\"evidence_quote\":\"Stomach, greater curvature, laparoscopic wedge resection — PATHOLOGIC DIAGNOSIS: Gastrointestinal stromal tumor, spindle cell type, 3.6 cm, mitotic rate 2/5 mm², margins negative.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_004_08",
+  "raw": "{\"findings\":[{\"diagnosis\":\"invasive non-mucinous adenocarcinoma\",\"site\":\"Right lower lobe\",\"grade\":\"IASLC grade 2\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"acinar predominant\",\"evidence_quote\":\"Our diagnosis: Right lower lobe, wedge resection: invasive non-mucinous adenocarcinoma, acinar predominant, IASLC grade 2.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_004_09",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_004_10",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Papillary thyroid carcinoma\",\"site\":\"Thyroid, right lobe\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"classic subtype\",\"evidence_quote\":\"A. Thyroid, right lobe: Papillary thyroid carcinoma, classic subtype, 2.2 cm, with minimal extrathyroidal extension into perithyroidal fat.\"},{\"diagnosis\":\"Papillary thyroid carcinoma\",\"site\":\"Thyroid, left lobe\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"invasive encapsulated follicular subtype\",\"evidence_quote\":\"B. Thyroid, left lobe: Papillary thyroid carcinoma, invasive encapsulated follicular subtype, 0.7 cm; background lymphocytic thyroiditis.\"},{\"diagnosis\":\"Metastatic papillary thyroid carcinoma\",\"site\":\"Lymph nodes, right level VI\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"C. Lymph nodes, right level VI: Metastatic papillary thyroid carcinoma in 2 of 5 nodes, largest deposit 4 mm, no extranodal extension.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_005_01",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Endometrioid adenocarcinoma\",\"site\":\"Endometrium\",\"grade\":\"FIGO grade 2\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"Endometrium, sampling: Endometrioid adenocarcinoma, FIGO grade 2.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_005_02",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_005_03",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Invasive adenocarcinoma\",\"site\":\"Sigmoid colon\",\"grade\":\"low grade\",\"differentiation\":\"moderately differentiated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"A. Sigmoid colon, anterior resection: Invasive adenocarcinoma, moderately differentiated (low grade), invading through muscularis propria into pericolorectal fat.\"},{\"diagnosis\":\"Metastatic colorectal adenocarcinoma\",\"site\":\"Liver, segment 6\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"B. Liver, segment 6, wedge excision: Metastatic colorectal adenocarcinoma, 1.3 cm, margin 2 mm.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_005_04",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Invasive lobular carcinoma\",\"site\":\"Right breast, 10 o'clock\",\"grade\":\"Nottingham grade 2\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"classic type\",\"evidence_quote\":\"Right breast, 10 o'clock, core biopsy: Invasive lobular carcinoma, classic type, Nottingham grade 2.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_005_05",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_005_06",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Basal cell carcinoma\",\"site\":\"Left nasal ala\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"nodular type\",\"evidence_quote\":\"A | Left nasal ala, shave | Basal cell carcinoma, nodular type; deep margin involved\"},{\"diagnosis\":\"Squamous cell carcinoma\",\"site\":\"Right dorsal hand\",\"grade\":\"not stated\",\"differentiation\":\"well differentiated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"B | Right dorsal hand, excision | Squamous cell carcinoma, well differentiated, invasive to 1.8 mm; margins clear\"},{\"diagnosis\":\"Melanoma in situ\",\"site\":\"Left cheek\",\"grade\":\"not stated\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"lentigo maligna type\",\"evidence_quote\":\"C | Left cheek, punch | Melanoma in situ, lentigo maligna type; extends to lateral edge\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_005_07",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Myxoid liposarcoma\",\"site\":\"Left posterior thigh\",\"grade\":\"FNCLCC grade 1\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"DDIT3-rearranged\",\"evidence_quote\":\"Left posterior thigh, core biopsy: Myxoid liposarcoma, FNCLCC grade 1, DDIT3-rearranged.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_005_08",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_005_09",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Clear cell renal cell carcinoma\",\"site\":\"left kidney upper pole\",\"grade\":\"WHO/ISUP grade 3\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"Mass 1, left kidney upper pole (3.4 cm): Clear cell renal cell carcinoma, WHO/ISUP grade 3.\"},{\"diagnosis\":\"Papillary renal cell carcinoma\",\"site\":\"left kidney lower pole\",\"grade\":\"WHO/ISUP grade 2\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"not stated\",\"evidence_quote\":\"Mass 2, left kidney lower pole (1.1 cm): Papillary renal cell carcinoma, WHO/ISUP grade 2.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_pathology_005_10",
+  "raw": "{\"findings\":[{\"diagnosis\":\"Glioblastoma\",\"site\":\"Right temporal lobe\",\"grade\":\"CNS WHO grade 4\",\"differentiation\":\"not stated\",\"diagnostic_qualifier\":\"IDH-wildtype\",\"evidence_quote\":\"Integrated diagnosis: Right temporal lobe, resection: Glioblastoma, IDH-wildtype, CNS WHO grade 4.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_001_01",
+  "raw": "{\"findings\":[{\"therapy\":\"FOLFOX\",\"status\":\"completed\",\"date\":\"09/18/2024\",\"evidence_quote\":\"FOLFOX was given for 12 cycles; the last infusion was on 09/18/2024.\"},{\"therapy\":\"FOLFIRI plus panitumumab\",\"status\":\"started\",\"date\":\"11/30/2026\",\"evidence_quote\":\"Cycle 1 of FOLFIRI plus panitumumab was administered 11/30/2026 without infusion reaction.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_001_02",
+  "raw": "{\"findings\":[{\"therapy\":\"Osimertinib\",\"status\":\"held\",\"date\":\"12/03/2026\",\"evidence_quote\":\"Osimertinib interrupted 12/03/2026 after grade 2 pneumonitis on CT; no doses since.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_001_03",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_001_04",
+  "raw": "{\"findings\":[{\"therapy\":\"Definitive radiotherapy to the larynx\",\"status\":\"completed\",\"date\":\"11/21/2026\",\"evidence_quote\":\"Course: Definitive radiotherapy to the larynx, 63 Gy in 28 fractions; final fraction delivered 11/21/2026.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_001_05",
+  "raw": "{\"findings\":[{\"therapy\":\"R-CHOP\",\"status\":\"completed\",\"date\":\"06/2025\",\"evidence_quote\":\"Prior: six cycles of R-CHOP, finishing in 06/2025, with complete metabolic response.\"},{\"therapy\":\"involved-site radiation\",\"status\":\"started\",\"date\":\"12/08/2026\",\"evidence_quote\":\"Bridging: involved-site radiation to the left neck mass began 12/08/2026, 20 Gy in 5 fractions.\"},{\"therapy\":\"Axicabtagene ciloleucel\",\"status\":\"planned\",\"date\":\"01/11/2027\",\"evidence_quote\":\"Axicabtagene ciloleucel infusion is scheduled for 01/11/2027.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_001_06",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_001_07",
+  "raw": "{\"findings\":[{\"therapy\":\"Nivolumab\",\"status\":\"stopped\",\"date\":\"09/15/2026\",\"evidence_quote\":\"Nivolumab | 09/15/2026 | grade 3 colitis; permanently discontinued\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_001_08",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_001_09",
+  "raw": "{\"findings\":[{\"therapy\":\"Carboplatin/paclitaxel\",\"status\":\"completed\",\"date\":\"05/2026\",\"evidence_quote\":\"Carboplatin/paclitaxel x6 wrapped up 05/2026, CR.\"},{\"therapy\":\"Olaparib\",\"status\":\"held\",\"date\":\"10/20/2026\",\"evidence_quote\":\"Olaparib maint paused 10/20/2026 for Hgb 7.4, transfused x2.\"},{\"therapy\":\"olaparib\",\"status\":\"resumed\",\"date\":\"11/10/2026\",\"evidence_quote\":\"Back on olaparib 200 mg BID from 11/10/2026, tolerating.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_001_10",
+  "raw": "{\"findings\":[{\"therapy\":\"short-course pelvic radiotherapy\",\"status\":\"planned\",\"date\":\"12/16/2026\",\"evidence_quote\":\"Plan agreed with patient: short-course pelvic radiotherapy, 25 Gy in 5 fractions, is booked to begin 12/16/2026; simulation completed 12/09/2026.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_002_01",
+  "raw": "{\"findings\":[{\"therapy\":\"letrozole\",\"status\":\"ongoing\",\"date\":\"not stated\",\"evidence_quote\":\"She remains on letrozole 2.5 mg daily and reports mild arthralgia only.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_002_02",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_002_03",
+  "raw": "{\"findings\":[{\"therapy\":\"short-course pelvic radiotherapy\",\"status\":\"completed\",\"date\":\"14–18 September 2026\",\"evidence_quote\":\"Treatment to date: short-course pelvic radiotherapy, 25 Gy in 5 fractions, was delivered 14–18 September 2026.\"},{\"therapy\":\"CAPOX\",\"status\":\"started\",\"date\":\"06/10/2026\",\"evidence_quote\":\"CAPOX began on 06/10/2026 as part of total neoadjuvant therapy.\"},{\"therapy\":\"CAPOX\",\"status\":\"held\",\"date\":\"17/11/2026\",\"evidence_quote\":\"Cycle 4 of CAPOX was postponed on 17/11/2026 because of grade 3 sensory neuropathy.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_002_04",
+  "raw": "{\"findings\":[{\"therapy\":\"external beam radiotherapy (VMAT), 78 Gy in 39 fractions\",\"status\":\"planned\",\"date\":\"05/01/2027\",\"evidence_quote\":\"Prescription: external beam radiotherapy (VMAT), 78 Gy in 39 fractions, to prostate and proximal seminal vesicles. First fraction booked for 05/01/2027.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_002_05",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_002_06",
+  "raw": "{\"findings\":[{\"therapy\":\"R-CHOP\",\"status\":\"completed\",\"date\":\"07/2023\",\"evidence_quote\":\"Hx: R-CHOP x6 finished 07/2023 (CR on PET).\"},{\"therapy\":\"R-ICE\",\"status\":\"ongoing\",\"date\":\"11/11/2026\",\"evidence_quote\":\"Now: R-ICE C1D1 11/11/2026, tolerated w/ grade 2 nausea, no FN.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_002_07",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_002_08",
+  "raw": "{\"findings\":[{\"therapy\":\"Osimertinib\",\"status\":\"held\",\"date\":\"28 Nov 2026\",\"evidence_quote\":\"Osimertinib has been paused since 28 Nov 2026 because of new dry cough and ground-glass change on CT, possible pneumonitis.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_002_09",
+  "raw": "{\"findings\":[{\"therapy\":\"Imatinib\",\"status\":\"stopped\",\"date\":\"June 2025\",\"evidence_quote\":\"Imatinib 400 mg daily was discontinued in June 2025 after hepatic progression.\"},{\"therapy\":\"Sunitinib\",\"status\":\"started\",\"date\":\"3 July 2025\",\"evidence_quote\":\"Sunitinib was commenced on 3 July 2025.\"},{\"therapy\":\"sunitinib\",\"status\":\"ongoing\",\"date\":\"not stated\",\"evidence_quote\":\"She continues on sunitinib, now at 37.5 mg continuously\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_002_10",
+  "raw": "{\"findings\":[{\"therapy\":\"carboplatin/paclitaxel\",\"status\":\"started\",\"date\":\"08 Dec 2026\",\"evidence_quote\":\"Correction: the earlier entry dating the first carboplatin/paclitaxel infusion to 01 Dec 2026 was in error; the first infusion was given on 08 Dec 2026.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_003_01",
+  "raw": "{\"findings\":[{\"therapy\":\"radiation to the oropharynx and bilateral neck\",\"status\":\"completed\",\"date\":\"14 Oct 2026\",\"evidence_quote\":\"He received his last fraction of radiation to the oropharynx and bilateral neck on 14 Oct 2026, for a total of 70 Gy in 35 fractions.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_003_02",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_003_03",
+  "raw": "{\"findings\":[{\"therapy\":\"FOLFOX\",\"status\":\"completed\",\"date\":\"2024-08-21\",\"evidence_quote\":\"Adjuvant | FOLFOX | 12 of 12 cycles given; last dose 2024-08-21\"},{\"therapy\":\"FOLFIRI + bevacizumab\",\"status\":\"started\",\"date\":\"2025-01-09\",\"evidence_quote\":\"1L metastatic | FOLFIRI + bevacizumab | first infusion 2025-01-09\"},{\"therapy\":\"Bevacizumab\",\"status\":\"held\",\"date\":\"2026-11-06\",\"evidence_quote\":\"Comment: Bevacizumab withheld from 2026-11-06 pending ventral hernia repair on 2026-12-10; resumption to be decided by surgery team.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_003_04",
+  "raw": "{\"findings\":[{\"therapy\":\"Osimertinib\",\"status\":\"held\",\"date\":\"2026-10-28\",\"evidence_quote\":\"Osimertinib has been paused since 2026-10-28 because of grade 2 pneumonitis seen on CT; she is on a prednisone taper started the same week.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_003_05",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_003_06",
+  "raw": "{\"findings\":[{\"therapy\":\"Leuprolide\",\"status\":\"started\",\"date\":\"03 Jun 2026\",\"evidence_quote\":\"ADT: Leuprolide 22.5 mg depot, first injection 03 Jun 2026.\"},{\"therapy\":\"IMRT\",\"status\":\"started\",\"date\":\"17 Aug 2026\",\"evidence_quote\":\"RT: IMRT to prostate and seminal vesicles began 17 Aug 2026 and the 39th and final fraction was delivered 12 Oct 2026 (78 Gy).\"},{\"therapy\":\"IMRT\",\"status\":\"completed\",\"date\":\"12 Oct 2026\",\"evidence_quote\":\"RT: IMRT to prostate and seminal vesicles began 17 Aug 2026 and the 39th and final fraction was delivered 12 Oct 2026 (78 Gy).\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_003_07",
+  "raw": "{\"findings\":[{\"therapy\":\"Olaparib\",\"status\":\"planned\",\"date\":\"2027-01-05\",\"evidence_quote\":\"Olaparib 300 mg BID has been prescribed and the start date is set for 2027-01-05, after repeat CBC.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_003_08",
+  "raw": "{\"findings\":[{\"therapy\":\"R-CHOP\",\"status\":\"started\",\"date\":\"2026-08-04\",\"evidence_quote\":\"R-CHOP q21d: C1D1 2026-08-04.\"},{\"therapy\":\"R-CHOP\",\"status\":\"held\",\"date\":\"2026-09-29\",\"evidence_quote\":\"R-CHOP C4 postponed 2026-09-29 (admitted w/ febrile neutropenia, cultures neg).\"},{\"therapy\":\"R-CHOP\",\"status\":\"resumed\",\"date\":\"2026-10-20\",\"evidence_quote\":\"R-CHOP back on w/ C4 2026-10-20, now with pegfilgrastim.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_003_09",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_003_10",
+  "raw": "{\"findings\":[{\"therapy\":\"Adjuvant pembrolizumab\",\"status\":\"stopped\",\"date\":\"2026-09-15\",\"evidence_quote\":\"Adjuvant pembrolizumab was permanently discontinued on 2026-09-15 after grade 3 immune-mediated colitis; seven doses had been given.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_004_01",
+  "raw": "{\"findings\":[{\"therapy\":\"definitive radiotherapy\",\"status\":\"completed\",\"date\":\"14 March 2025\",\"evidence_quote\":\"The patient finished definitive radiotherapy to 70 Gy in 35 fractions on 14 March 2025.\"},{\"therapy\":\"Weekly cisplatin\",\"status\":\"stopped\",\"date\":\"21 February 2025\",\"evidence_quote\":\"Weekly cisplatin given alongside radiation was cut short after cycle 4 on 21 February 2025 because of rising creatinine.\"},{\"therapy\":\"Pembrolizumab\",\"status\":\"started\",\"date\":\"03/11/2025\",\"evidence_quote\":\"Pembrolizumab monotherapy began on 03/11/2025.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_004_02",
+  "raw": "{\"findings\":[{\"therapy\":\"Degarelix\",\"status\":\"started\",\"date\":\"9 September 2025\",\"evidence_quote\":\"Degarelix loading dose administered 9 September 2025.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_004_03",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_004_04",
+  "raw": "{\"findings\":[{\"therapy\":\"CAPOX\",\"status\":\"started\",\"date\":\"13/10/2025\",\"evidence_quote\":\"the first CAPOX cycle was actually administered on 13/10/2025 after a delay for wound healing.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_004_05",
+  "raw": "{\"findings\":[{\"therapy\":\"Letrozole + palbociclib\",\"status\":\"started\",\"date\":\"05/2024\",\"evidence_quote\":\"Letrozole + palbociclib started 05/2024.\"},{\"therapy\":\"Palbociclib\",\"status\":\"held\",\"date\":\"02 Dec 2025\",\"evidence_quote\":\"Palbociclib paused from 02 Dec 2025 pending count recovery; letrozole continues unchanged.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_004_06",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_004_07",
+  "raw": "{\"findings\":[{\"therapy\":\"R-CHOP\",\"status\":\"completed\",\"date\":\"18 July 2025\",\"evidence_quote\":\"Six cycles of R-CHOP were given, the last on 18 July 2025.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_004_08",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_004_09",
+  "raw": "{\"findings\":[{\"therapy\":\"Short-course RT 25 Gy/5 fx\",\"status\":\"completed\",\"date\":\"11/04/2025\",\"evidence_quote\":\"Short-course RT 25 Gy/5 fx | finished 11/04/2025 | delivered as prescribed\"},{\"therapy\":\"mFOLFOX6\",\"status\":\"started\",\"date\":\"28/04/2025\",\"evidence_quote\":\"mFOLFOX6 | first dose 28/04/2025 | oxaliplatin dropped from cycle 6 onward for neuropathy\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_004_10",
+  "raw": "{\"findings\":[{\"therapy\":\"gemcitabine with nab-paclitaxel\",\"status\":\"planned\",\"date\":\"15 December 2025\",\"evidence_quote\":\"Consensus: gemcitabine with nab-paclitaxel, first infusion booked for 15 December 2025, dose-reduced by 20%.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_005_01",
+  "raw": "{\"findings\":[{\"therapy\":\"letrozole\",\"status\":\"started\",\"date\":\"11/02/2026\",\"evidence_quote\":\"Today she reports taking the first letrozole tablet on 11/02/2026 after insurance approval.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_005_02",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_005_03",
+  "raw": "{\"findings\":[{\"therapy\":\"carboplatin/pemetrexed/pembrolizumab\",\"status\":\"started\",\"date\":\"03/10/2026\",\"evidence_quote\":\"03/10/2026: carboplatin/pemetrexed/pembrolizumab cycle 1 infused.\"},{\"therapy\":\"carboplatin/pemetrexed/pembrolizumab\",\"status\":\"completed\",\"date\":\"05/12/2026\",\"evidence_quote\":\"05/12/2026: fourth and final carboplatin/pemetrexed/pembrolizumab cycle given.\"},{\"therapy\":\"Pemetrexed/pembrolizumab\",\"status\":\"held\",\"date\":\"10/21/2026\",\"evidence_quote\":\"Pemetrexed/pembrolizumab maintenance withheld from 10/21/2026; prednisone taper begun.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_005_04",
+  "raw": "{\"findings\":[{\"therapy\":\"IMRT, 70 Gy in 28 fractions, to prostate and seminal vesicles\",\"status\":\"completed\",\"date\":\"08/29/2025\",\"evidence_quote\":\"Course: IMRT, 70 Gy in 28 fractions, to prostate and seminal vesicles; last fraction given 08/29/2025.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_005_05",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_005_06",
+  "raw": "{\"findings\":[{\"therapy\":\"FOLFOX + panitumumab\",\"status\":\"held\",\"date\":\"06/03/2026\",\"evidence_quote\":\"FOLFOX + panitumumab withheld on 06/03/2026 for grade 3 neutropenia, ANC 0.6.\"},{\"therapy\":\"FOLFOX + panitumumab\",\"status\":\"resumed\",\"date\":\"06/17/2026\",\"evidence_quote\":\"FOLFOX + panitumumab restarted at dose level -1 on 06/17/2026.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_005_07",
+  "raw": "{\"findings\":[{\"therapy\":\"Radiation with concurrent temozolomide\",\"status\":\"planned\",\"date\":\"12/28/2026\",\"evidence_quote\":\"Radiation with concurrent temozolomide is scheduled to begin 12/28/2026; CT simulation is booked for 12/16/2026.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_005_08",
+  "raw": "{\"findings\":[{\"therapy\":\"daratumumab/lenalidomide/dexamethasone\",\"status\":\"ongoing\",\"date\":\"not stated\",\"evidence_quote\":\"She remains on daratumumab/lenalidomide/dexamethasone, now in cycle 14, with M-spike down to 0.2 g/dL and no new bone pain.\"}]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_005_09",
+  "raw": "{\"findings\":[]}",
+  "finish": "stop"
+ },
+ {
+  "model": "joint2000",
+  "id": "fresh_eval_therapy_005_10",
+  "raw": "{\"findings\":[{\"therapy\":\"definitive IMRT 70 Gy/35 fx with weekly cisplatin\",\"status\":\"started\",\"date\":\"02/02/2026\",\"evidence_quote\":\"Initial: definitive IMRT 70 Gy/35 fx with weekly cisplatin, started 02/02/2026.\"},{\"therapy\":\"Cisplatin\",\"status\":\"stopped\",\"date\":\"03/04/2026\",\"evidence_quote\":\"Cisplatin was discontinued on 03/04/2026 after the fourth dose for acute kidney injury.\"},{\"therapy\":\"IMRT\",\"status\":\"completed\",\"date\":\"03/20/2026\",\"evidence_quote\":\"IMRT concluded on 03/20/2026 as prescribed.\"}]}",
+  "finish": "stop"
+ }
+]

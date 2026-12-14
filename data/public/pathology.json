@@ -1,0 +1,17 @@
+{
+ "case": "TCGA-QH-A65Z",
+ "ocr_excerpt": "Localisation: temporal lobe\nDiagnosis: oligodendroglioma (grade 2 WHO)",
+ "answer": {
+  "final_diagnosis": "oligodendroglioma",
+  "diagnosis_quote": "oligodendroglioma (grade 2 WHO)",
+  "grade_written": "II",
+  "grade_quote": "grade 2 WHO",
+  "laterality": "left",
+  "laterality_quote": "temporal lobe"
+ },
+ "checks": {
+  "final_diagnosis": "ok",
+  "grade_written": "ok",
+  "laterality": "value_not_in_quote"
+ }
+}

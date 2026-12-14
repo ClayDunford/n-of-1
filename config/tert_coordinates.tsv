@@ -1,0 +1,4 @@
+gene	alteration	transcript	build	chromosome	pos	ref	alt	mapping	reference_url
+TERT	c.-124C>T	NM_198253.3	GRCh37	5	1295228	G	A	versioned	https://www.ncbi.nlm.nih.gov/clinvar/RCV002223145/
+TERT	c.-124C>T	NM_198253.2	GRCh37	5	1295228	G	A	versioned	https://www.ncbi.nlm.nih.gov/clinvar/RCV002223145/
+TERT	c.-124C>T	NM_198253	GRCh37	5	1295228	G	A	provisional	https://www.ncbi.nlm.nih.gov/clinvar/RCV002223145/

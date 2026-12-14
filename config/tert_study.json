@@ -1,0 +1,17 @@
+{
+  "doi": "10.1093/neuonc/noaa267",
+  "citation": "Thomas et al., Neuro-Oncology (2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8041331/",
+  "gene": "TERT",
+  "exposure": "TERT promoter mutations (C228T or C250T)",
+  "results": [
+    {"endpoint":"frequency", "population":"Adult patients by age", "unit":"patients", "n":28,
+     "positive":7, "description":"Patients with either promoter mutation", "location":"Abstract and Figure 1"},
+    {"endpoint":"expression", "population":"Tumor specimens grouped by promoter status", "unit":"normalized RNA counts",
+     "value":38.8, "comparison":1.3, "description":"Higher TERT RNA in promoter-mutant tumors", "test":"Kruskal-Wallis", "p":0.0000013,
+     "location":"Results and Supplementary Figure S14A"},
+    {"endpoint":"progression", "population":"Adult methylation subgroup with follow-up", "unit":"patients", "n":21,
+     "positive":5, "description":"Shorter progression-free survival in the promoter-mutant group", "test":"log-rank", "p":0.015,
+     "location":"Figure 4"}
+  ]
+}
